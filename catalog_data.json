@@ -1,0 +1,1211 @@
+{
+  "business": {
+    "name": "Swastik Packaging",
+    "tagline": "Gift packaging & corporate gifting \u00b7 Visakhapatnam",
+    "address": "29-6-25 Hotel Amaravathi Lane, Daba Gardens, Visakhapatnam, Andhra Pradesh 530020",
+    "phones": [
+      "+91 98660 51321",
+      "+91 78932 06509"
+    ],
+    "email": null
+  },
+  "pricing": "Pricing on request",
+  "customisation": "Customisation is available",
+  "total_products": 100,
+  "products": [
+    {
+      "code": "6004",
+      "name": "6004",
+      "size": "9.5 \u00d7 9.5 \u00d7 3.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6004_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6004B",
+      "name": "6004B",
+      "size": "9.5 \u00d7 9.5 \u00d7 3.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6004B_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6004D",
+      "name": "6004D",
+      "size": "9.5 \u00d7 9.5 \u00d7 3.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6004D_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6006B",
+      "name": "6006B",
+      "size": "9 \u00d7 6.5 \u00d7 3.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6006B_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6006D",
+      "name": "6006D",
+      "size": "9 \u00d7 6.5 \u00d7 3.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6006D_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6018B",
+      "name": "6018B",
+      "size": "10 \u00d7 10 \u00d7 4.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6018B_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6074",
+      "name": "6074",
+      "size": "18 \u00d7 14.5 \u00d7 4 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6074_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6009",
+      "name": "6009",
+      "size": "11 \u00d7 10 \u00d7 3.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6009_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6043C",
+      "name": "6043C",
+      "size": "9 \u00d7 5 \u00d7 3.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6043C_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6045",
+      "name": "6045",
+      "size": "9 \u00d7 9 \u00d7 3.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6045_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6029C",
+      "name": "6029C",
+      "size": "10 \u00d7 10 \u00d7 6 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6029C_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6005A",
+      "name": "6005A",
+      "size": "16 \u00d7 12 \u00d7 4 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6005A_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6011C",
+      "name": "6011C",
+      "size": "14 \u00d7 10 \u00d7 4.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6011C_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6011",
+      "name": "6011",
+      "size": "14 \u00d7 10 \u00d7 4.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6011_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6011A",
+      "name": "6011A",
+      "size": "14 \u00d7 10 \u00d7 4.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6011A_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6018C",
+      "name": "6018C",
+      "size": "10 \u00d7 10 \u00d7 4.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6018C_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6075",
+      "name": "6075",
+      "size": "10 \u00d7 10 \u00d7 3.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6075_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6075A",
+      "name": "6075A",
+      "size": "10 \u00d7 10 \u00d7 3.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6075A_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6014",
+      "name": "6014",
+      "size": "15 \u00d7 7 \u00d7 8 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6014_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6010A",
+      "name": "6010A",
+      "size": "10 \u00d7 10 \u00d7 4.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6010A_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6010",
+      "name": "6010",
+      "size": "10 \u00d7 10 \u00d7 4.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6010_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6012A",
+      "name": "6012A",
+      "size": "17.75 \u00d7 7.5 \u00d7 2.7 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6012A_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6005",
+      "name": "6005",
+      "size": "13 \u00d7 6 \u00d7 3.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6005_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6005D",
+      "name": "6005D",
+      "size": "13 \u00d7 6 \u00d7 3.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6005D_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6040",
+      "name": "6040",
+      "size": null,
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6040_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6040A",
+      "name": "6040A",
+      "size": null,
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6040A_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6418",
+      "name": "6418",
+      "size": "14 \u00d7 10 \u00d7 4.5 in",
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6418_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6420",
+      "name": "6420",
+      "size": null,
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6420_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6407",
+      "name": "6407",
+      "size": null,
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6407_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6403",
+      "name": "6403",
+      "size": null,
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6403_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6416",
+      "name": "6416",
+      "size": null,
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6416_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6401",
+      "name": "6401",
+      "size": null,
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6401_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6405",
+      "name": "6405",
+      "size": null,
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6405_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "6006",
+      "name": "6006",
+      "size": null,
+      "group": "Gift boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/6006_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 001",
+      "name": "Shahi Gulaboo",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift001_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift001_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 002",
+      "name": "Transparent Tohfa",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift002_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift002_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 003",
+      "name": "Rolex Slider",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift003_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift003_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 004",
+      "name": "Sultan'S Legacy",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift004_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift004_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 005",
+      "name": "Madhubani",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift005_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift005_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 006",
+      "name": "Manmohak Petals",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift006_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift006_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 007",
+      "name": "Velvet Blossom",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift007_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift007_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 008",
+      "name": "Raj Mudra",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift008_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift008_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 009",
+      "name": "Shahi Pushp",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift009_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift009_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 010",
+      "name": "New P.K. Radio",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift010_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift010_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 011",
+      "name": "The Nawabi Chest",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift011_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift011_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 012",
+      "name": "Butterfly Royale",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift012_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift012_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 013",
+      "name": "Giant Samosa",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift013_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift013_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 014",
+      "name": "Shahi Chakra",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift014_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift014_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 015",
+      "name": "Darbar Treasure",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift015_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift015_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 016",
+      "name": "Darbar-E-Khass",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift016_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift016_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 017",
+      "name": "Trendy Trikon",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift017_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift017_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 018",
+      "name": "Raj Mahal",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift018_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift018_2.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift018_3.jpg"
+      ],
+      "gallery_count": 3,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Raj_Mahal_image75.jpg"
+      ]
+    },
+    {
+      "code": "GIFT 019",
+      "name": "Oblique Box",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift019_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift019_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 020",
+      "name": "Shell",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift020_1.jpg"
+      ],
+      "gallery_count": 1,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 021",
+      "name": "Royal Harvest",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift021_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift021_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 022",
+      "name": "Mandala Hamper Box",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift022_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift022_2.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift022_3.jpg"
+      ],
+      "gallery_count": 3,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Mandala_Hamper_Box_image89.jpg",
+        "workspace/swastik_catalog/pictures_to_add/Mandala_Hamper_Box_image90.jpg"
+      ]
+    },
+    {
+      "code": "GIFT 023",
+      "name": "Shahi Hamper Velvet",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift023_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift023_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 024",
+      "name": "Ratan Box",
+      "size": "7 \u00d7 10 in",
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift024_1.jpg"
+      ],
+      "gallery_count": 1,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Ratan_Box_image82.jpg"
+      ]
+    },
+    {
+      "code": "GIFT 025",
+      "name": "Velvet Grandeur",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift025_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift025_2.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift025_3.jpg"
+      ],
+      "gallery_count": 3,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Velvet_Grandeur_image56.jpg",
+        "workspace/swastik_catalog/pictures_to_add/Velvet_Grandeur_image57.jpg"
+      ]
+    },
+    {
+      "code": "GIFT 026",
+      "name": "Royal Aura",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift026_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift026_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 027",
+      "name": "Rajwada Luxe",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift027_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift027_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 028",
+      "name": "The Royal Hamper Casket",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift028_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift028_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 029",
+      "name": "Shahi Dwar",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift029_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift029_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 030",
+      "name": "Ruby Blossom Hamper Chest",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift030_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift030_2.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift030_3.jpg"
+      ],
+      "gallery_count": 3,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Ruby_Blossom_Hamper_Chest_image47.jpg"
+      ]
+    },
+    {
+      "code": "GIFT 031",
+      "name": "Gulnaar Hamper Majesty",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift031_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift031_2.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift031_3.jpg"
+      ],
+      "gallery_count": 3,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Gulnaar_Hamper_Majesty_image4.jpg"
+      ]
+    },
+    {
+      "code": "GIFT 032",
+      "name": "Royal Hamper Legacy",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift032_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift032_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 033",
+      "name": "Shahi Hamper Sandook",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift033_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift033_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 034",
+      "name": "Morbagh Royal",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift034_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift034_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 035",
+      "name": "Mayur Mahal",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift035_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift035_2.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift035_3.jpg"
+      ],
+      "gallery_count": 3,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Mayur_Mahal_image2.jpg"
+      ]
+    },
+    {
+      "code": "GIFT 036",
+      "name": "Noor-E-Mayur",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift036_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift036_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 037",
+      "name": "Gajraj Hamper Darbar",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift037_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift037_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 038",
+      "name": "Raj Hamper Angan",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift038_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift038_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 039",
+      "name": "Bagh-E-Royale",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift039_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift039_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 040",
+      "name": "Peacock Paradise",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift040_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift040_2.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift040_3.jpg"
+      ],
+      "gallery_count": 3,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 041",
+      "name": "Royal Jute Hamper Basket",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift041_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift041_2.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift041_3.jpg"
+      ],
+      "gallery_count": 3,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Royal_Jute_Hamper_Basket_image74.jpg"
+      ]
+    },
+    {
+      "code": "GIFT 042",
+      "name": "Maharaja Hamper Basket",
+      "size": "9 \u00d7 9 / 11 \u00d7 11 in",
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift042_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift042_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 043",
+      "name": "Shehenshah Treasure",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift043_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift043_2.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift043_3.jpg"
+      ],
+      "gallery_count": 3,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Shehenshah_Treasure_image19.jpg",
+        "workspace/swastik_catalog/pictures_to_add/Shehenshah_Treasure_image20.jpg"
+      ]
+    },
+    {
+      "code": "GIFT 044",
+      "name": "Casa Royale",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift044_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift044_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 045",
+      "name": "Mayur Khajana",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift045_1.jpg"
+      ],
+      "gallery_count": 1,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Mayur_Khajana_image78.jpg"
+      ]
+    },
+    {
+      "code": "GIFT 046",
+      "name": "Mayur Khajana (2)",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift046_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift046_2.jpg"
+      ],
+      "gallery_count": 2,
+      "new_local_images": []
+    },
+    {
+      "code": "GIFT 047",
+      "name": "Darbar-E-Aam",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift047_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift047_2.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift047_3.jpg"
+      ],
+      "gallery_count": 3,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Darbar_e_Aam_blue_variant_image27.jpg"
+      ]
+    },
+    {
+      "code": "GIFT 048",
+      "name": "Darbar-E-Aam (2)",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift048_1.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift048_2.jpg",
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/gift048_3.jpg"
+      ],
+      "gallery_count": 3,
+      "new_local_images": []
+    },
+    {
+      "code": "UB HAMPER 01",
+      "name": "Heritage Hamper Box",
+      "size": "10 \u00d7 8 \u00d7 3 in",
+      "group": "Hamper & chocolate boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/ub01_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "UB HAMPER 02",
+      "name": "Festival Hamper Box",
+      "size": "10 \u00d7 8 \u00d7 3 in",
+      "group": "Hamper & chocolate boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/ub02_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "UB HAMPER 03",
+      "name": "Sliding Matchbox",
+      "size": "10 \u00d7 8 \u00d7 3 in",
+      "group": "Hamper & chocolate boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/ub03_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "UB HAMPER 04",
+      "name": "Chocolate 9 + 2 Jars Box",
+      "size": null,
+      "group": "Hamper & chocolate boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/ub04_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "UB HAMPER 05",
+      "name": "Chocolate 6 Cavity Box",
+      "size": null,
+      "group": "Hamper & chocolate boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/ub05_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "UB HAMPER 06",
+      "name": "Chocolate 9 Cavity Box",
+      "size": null,
+      "group": "Hamper & chocolate boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/ub06_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "UB HAMPER 07",
+      "name": "Chocolate 15 Cavity Box",
+      "size": null,
+      "group": "Hamper & chocolate boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/ub07_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "UB HAMPER 08",
+      "name": "Hamper Box",
+      "size": "10 \u00d7 8 \u00d7 3 in",
+      "group": "Hamper & chocolate boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/ub08_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "UB HAMPER 09",
+      "name": "Hamper Box (2)",
+      "size": null,
+      "group": "Hamper & chocolate boxes",
+      "existing_images": [
+        "https://15c888b4-9d2e-4159-be56-19a51435a442.frame.claudeusercontent.com/_f/1794986776-406a/images/ub09_1.jpg"
+      ],
+      "gallery_count": null,
+      "new_local_images": []
+    },
+    {
+      "code": "NEW 01",
+      "name": "Gulab Royale",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [],
+      "gallery_count": 2,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Gulab_Royale_image25.jpg",
+        "workspace/swastik_catalog/pictures_to_add/Gulab_Royale_image26.jpg"
+      ],
+      "is_new": true
+    },
+    {
+      "code": "NEW 02",
+      "name": "Meadow Royale",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [],
+      "gallery_count": 1,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Meadow_Royale_image28.jpg"
+      ],
+      "is_new": true
+    },
+    {
+      "code": "NEW 03",
+      "name": "Heritage Mandala",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [],
+      "gallery_count": 1,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Heritage_Mandala_image29.jpg"
+      ],
+      "is_new": true
+    },
+    {
+      "code": "NEW 04",
+      "name": "Peacock Tales",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [],
+      "gallery_count": 1,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Peacock_Tales_image30.jpg"
+      ],
+      "is_new": true
+    },
+    {
+      "code": "NEW 05",
+      "name": "Royal Darbar",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [],
+      "gallery_count": 1,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Royal_Darbar_image31.jpg"
+      ],
+      "is_new": true
+    },
+    {
+      "code": "NEW 06",
+      "name": "Rajwadi Dhol",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [],
+      "gallery_count": 2,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Rajwadi_Dhol_image66.jpg",
+        "workspace/swastik_catalog/pictures_to_add/Rajwadi_Dhol_image67.jpg"
+      ],
+      "is_new": true
+    },
+    {
+      "code": "NEW 07",
+      "name": "Bagh-e-Nazara",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [],
+      "gallery_count": 1,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Bagh_e_Nazara_image70.jpg"
+      ],
+      "is_new": true
+    },
+    {
+      "code": "NEW 08",
+      "name": "Hathi Mahal",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [],
+      "gallery_count": 1,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Hathi_Mahal_image72.jpg"
+      ],
+      "is_new": true
+    },
+    {
+      "code": "NEW 09",
+      "name": "Crystal Treasure",
+      "size": null,
+      "group": "Named gift boxes & hampers",
+      "existing_images": [],
+      "gallery_count": 2,
+      "new_local_images": [
+        "workspace/swastik_catalog/pictures_to_add/Crystal_Treasure_image91.jpg",
+        "workspace/swastik_catalog/pictures_to_add/Crystal_Treasure_image92.jpg"
+      ],
+      "is_new": true
+    }
+  ],
+  "notes": "26 new pictures in workspace/swastik_catalog/pictures_to_add/ are the only additions; 70 document pictures were duplicates already in the catalog. No DK logo or design-only main images. Search must match name, code and size."
+}

@@ -1,0 +1,1234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>Swastik Packaging — Product Catalog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FFF8F0; --cream2:#FCE5D3; --card:#FFFDF9; --ink:#7A3B2E; --muted:#9A6A5E;
+    --brown:#7A3B2E; --brown2:#7A3B2E; --gold:#B76E79; --gold2:#F2B880; --line:#EFD3BE;
+    --green:#1f7a4d; --shadow:0 10px 30px rgba(122,59,46,.16);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:Karla,system-ui,-apple-system,"Segoe UI",sans-serif;
+       padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  button,input{font:inherit}
+  button{cursor:pointer}
+  a{color:inherit}
+  .wrap{max-width:1220px;margin:0 auto;padding:0 18px}
+
+  /* Header */
+  header{background:linear-gradient(160deg,var(--cream2),var(--cream) 72%);color:var(--ink);border-bottom:1px solid var(--line)}
+  .topbar{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between;padding:18px 0 14px}
+  .brand{font-family:"Playfair Display",Georgia,serif;font-size:clamp(26px,4.5vw,38px);font-weight:700;letter-spacing:.01em;color:var(--brown);line-height:1.05}
+  .tagline{font-size:14px;color:#9A6A5E;margin-top:4px;letter-spacing:.02em}
+  .head-phones{display:flex;flex-wrap:wrap;gap:8px}
+  .head-phones a{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:8px 14px;border:1px solid rgba(183,110,121,.55);
+    border-radius:999px;text-decoration:none;font-weight:700;font-size:14.5px;color:#7A3B2E;background:rgba(255,255,255,.55)}
+  .head-phones a:hover{background:rgba(242,184,128,.35)}
+  .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;padding:20px 0 34px}
+  .hero h1{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:clamp(30px,5vw,50px);line-height:1.12;margin:0 0 12px;color:#7A3B2E}
+  .hero h1 em{color:var(--gold);font-style:italic}
+  .hero p{margin:0 0 20px;font-size:16.5px;line-height:1.55;color:#8A5A4C;max-width:34em}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:999px;
+    border:1px solid transparent;font-weight:800;font-size:15px;text-decoration:none;transition:background .15s,transform .15s}
+  .btn-gold{background:var(--gold);color:#FFF8F0}
+  .btn-gold:hover{filter:brightness(1.06)}
+  .btn-ghost{background:transparent;border-color:rgba(183,110,121,.6);color:#7A3B2E}
+  .btn-ghost:hover{background:rgba(242,184,128,.35)}
+  .hero-photos{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:330px}
+  .hero-photos img{width:100%;height:100%;object-fit:cover;border-radius:14px;border:2px solid rgba(242,184,128,.9);display:block}
+  .hero-photos img:first-child{grid-row:1/3}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:22px;font-size:14px;color:#9A6A5E}
+  .hero-stats b{color:#7A3B2E;font-size:17px}
+
+  /* Customised hampers & corporate gifts banner */
+  .custom-banner{padding:30px 0 6px}
+  .custom-banner-inner{position:relative;overflow:hidden;display:grid;grid-template-columns:1.08fr .92fr;
+    gap:24px;align-items:center;border:1px solid rgba(183,110,121,.35);border-radius:26px;
+    background:linear-gradient(115deg,#FCE5D3 0%,#F9DCC4 58%,#F2C9A8 100%);
+    padding:clamp(28px,4.5vw,52px);box-shadow:0 18px 42px rgba(122,59,46,.14)}
+  .custom-banner-inner::before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+    border:1.5px solid rgba(183,110,121,.28);right:-120px;top:-170px;pointer-events:none}
+  .custom-banner-inner::after{content:"";position:absolute;width:210px;height:210px;border-radius:50%;
+    border:1.5px solid rgba(183,110,121,.22);left:-90px;bottom:-130px;pointer-events:none}
+  .custom-copy{position:relative;z-index:2;max-width:36em}
+  .custom-eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:800;
+    letter-spacing:.14em;text-transform:uppercase;color:#A85A66;margin:0 0 14px}
+  .custom-eyebrow::before,.custom-eyebrow::after{content:"";width:26px;height:1.5px;background:var(--gold)}
+  .custom-copy h2{font-family:"Playfair Display",Georgia,serif;font-weight:700;color:var(--brown);
+    font-size:clamp(32px,4.6vw,54px);line-height:1.1;margin:0 0 14px;letter-spacing:.005em}
+  .custom-copy h2 em{color:var(--gold);font-style:italic}
+  .custom-copy p{margin:0 0 24px;font-size:clamp(16px,1.7vw,19px);line-height:1.55;color:#6E463A;max-width:32em}
+  .custom-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+  .btn-enquire{background:#B76E79;color:#FFF8F0;border-radius:8px;min-height:52px;padding:14px 34px;
+    font-size:15px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+    box-shadow:0 12px 26px rgba(183,110,121,.38)}
+  .btn-enquire:hover{background:#A85A66}
+  .custom-call{font-weight:800;color:var(--brown);text-decoration:none;border-bottom:2px solid rgba(183,110,121,.55);
+    padding:6px 0;min-height:44px;display:inline-flex;align-items:center}
+  .custom-call:hover{color:#A85A66}
+  .custom-points{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+  .custom-points li{background:rgba(255,248,240,.72);border:1px solid rgba(183,110,121,.4);color:#7A3B2E;
+    border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700}
+  .custom-collage{position:relative;z-index:1;min-height:360px}
+  .custom-collage figure{position:absolute;margin:0;background:#FFFDF9;padding:8px;border-radius:14px;
+    box-shadow:0 18px 38px rgba(122,59,46,.28)}
+  .custom-collage img{display:block;width:100%;height:100%;object-fit:cover;border-radius:9px}
+  .custom-collage .shot-main{width:64%;height:248px;right:4%;top:8px;transform:rotate(2deg);z-index:2}
+  .custom-collage .shot-tall{width:38%;height:272px;left:0;top:44px;transform:rotate(-4deg);z-index:3}
+  .custom-collage .shot-wide{width:52%;height:158px;right:0;bottom:0;transform:rotate(-2deg);z-index:4}
+  .custom-collage .shot-small{width:34%;height:132px;left:24%;bottom:2px;transform:rotate(3deg);z-index:1}
+
+  /* Corporate gift categories */
+  .gift-categories{padding:46px 0 14px}
+  .gift-categories h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;color:var(--brown);
+    font-size:clamp(32px,4.4vw,46px);line-height:1.12;text-align:center;margin:0 0 10px}
+  .gift-categories .sub{margin:0 auto 8px;max-width:46em;text-align:center;font-size:16.5px;
+    line-height:1.55;color:#8A5A4C}
+  .gift-categories .ornament{display:flex;align-items:center;justify-content:center;gap:10px;margin:14px auto 28px}
+  .gift-categories .ornament::before,.gift-categories .ornament::after{content:"";width:64px;height:1.5px;
+    background:linear-gradient(90deg,transparent,var(--gold))}
+  .gift-categories .ornament::after{background:linear-gradient(90deg,var(--gold),transparent)}
+  .gift-categories .ornament span{width:8px;height:8px;border-radius:50%;background:var(--gold2);
+    border:1.5px solid var(--gold)}
+  .cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .cat-card{display:flex;flex-direction:column;width:100%;padding:0;font:inherit;text-align:inherit;cursor:pointer;
+    border-radius:14px;overflow:hidden;text-decoration:none;
+    background:var(--card);border:1px solid var(--line);box-shadow:0 2px 10px rgba(122,59,46,.07);
+    transition:box-shadow .18s,transform .18s}
+  .cat-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+  .cat-card:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  .cat-photo{display:block;position:relative;aspect-ratio:5/4;overflow:hidden;background:var(--cream2)}
+  .cat-view{position:absolute;right:10px;bottom:10px;background:rgba(122,59,46,.88);color:#FFF8F0;
+    font-size:12.5px;font-weight:800;letter-spacing:.02em;padding:6px 12px;border-radius:999px}
+  .cat-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+  .cat-card:hover .cat-photo img{transform:scale(1.04)}
+  .cat-label{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;
+    background:#7A3B2E;color:#FFF8F0;font-weight:700;font-size:16.5px;line-height:1.3;
+    padding:15px 14px;min-height:66px;border-top:3px solid var(--gold2)}
+  .cat-note{margin:20px 0 0;text-align:center;font-size:14.5px;color:var(--muted)}
+  .cat-note a{font-weight:800;color:#A85A66}
+
+  /* Category gallery (opens when a category card is tapped) */
+  body.gallery-open{overflow:hidden}
+  .cat-gallery{position:fixed;inset:0;z-index:65;display:none;overflow-y:auto;background:var(--cream)}
+  .cat-gallery.open{display:block}
+  .cat-gallery-inner{padding:22px 18px calc(54px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .cat-gallery-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .cat-back{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;
+    border:1.5px solid rgba(183,110,121,.6);background:var(--card);color:var(--brown);
+    font-weight:800;font-size:14.5px}
+  .cat-back:hover{background:var(--cream2)}
+  .cat-back:focus-visible,.cat-gallery-enquire:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  .cat-gallery-head{text-align:center;max-width:46em;margin:26px auto 6px}
+  .cat-gallery-eyebrow{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+    color:#A85A66;margin:0 0 10px}
+  .cat-gallery-head h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;color:var(--brown);
+    font-size:clamp(32px,4.6vw,48px);line-height:1.12;margin:0 0 10px}
+  .cat-gallery-head p{margin:0;font-size:16.5px;line-height:1.55;color:#8A5A4C}
+  .cat-gallery-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 18px;align-items:center;margin:20px 0 4px}
+  .cat-gallery-enquire{display:inline-flex;align-items:center;justify-content:center;min-height:48px;
+    padding:12px 28px;border-radius:999px;background:var(--gold);color:#FFF8F0;font-weight:800;
+    font-size:15px;text-decoration:none;box-shadow:0 12px 26px rgba(183,110,121,.32)}
+  .cat-gallery-enquire:hover{background:#A85A66}
+  .cat-gallery-count{text-align:center;color:var(--muted);font-size:14.5px;font-weight:700;margin:18px 0 14px}
+  .cat-gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .cat-gallery-card{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:var(--card);
+    border:1px solid var(--line);box-shadow:0 2px 10px rgba(122,59,46,.07);transition:box-shadow .18s,transform .18s}
+  .cat-gallery-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+  .cat-gallery-photo{display:block;width:100%;aspect-ratio:4/3;overflow:hidden;background:var(--cream2);
+    border:0;padding:0;cursor:zoom-in}
+  .cat-gallery-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+  .cat-gallery-card:hover .cat-gallery-photo img{transform:scale(1.04)}
+  .cat-gallery-photo:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+  .cat-gallery-body{flex:1;display:flex;flex-direction:column;padding:14px 16px 16px}
+  .cat-gallery-body h3{font-family:"Playfair Display",Georgia,serif;font-size:19px;font-weight:600;
+    line-height:1.25;margin:0 0 5px;color:var(--brown)}
+  .cat-gallery-body p{margin:0;font-size:14px;line-height:1.45;color:var(--muted)}
+  .cat-gallery-foot{margin-top:auto;padding-top:14px;display:flex;align-items:center;
+    justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .cat-gallery-foot .corp-price{font-size:13px;font-weight:700;color:#A85A66}
+  .cat-gallery-note{margin:26px auto 0;max-width:44em;text-align:center;font-size:15px;line-height:1.6;color:var(--muted)}
+  .cat-gallery-note a{font-weight:800;color:#A85A66}
+  .cat-gallery-bottom{display:flex;justify-content:center;margin-top:18px}
+
+  /* Corporate gifting collection */
+  .corp-collection{padding:40px 0 30px}
+  .corp-collection h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;color:var(--brown);
+    font-size:clamp(32px,4.4vw,46px);line-height:1.12;text-align:center;margin:0 0 10px}
+  .corp-collection .sub{margin:0 auto 8px;max-width:46em;text-align:center;font-size:16.5px;
+    line-height:1.55;color:#8A5A4C}
+  .corp-collection .ornament{display:flex;align-items:center;justify-content:center;gap:10px;margin:14px auto 28px}
+  .corp-collection .ornament::before,.corp-collection .ornament::after{content:"";width:64px;height:1.5px;
+    background:linear-gradient(90deg,transparent,var(--gold))}
+  .corp-collection .ornament::after{background:linear-gradient(90deg,var(--gold),transparent)}
+  .corp-collection .ornament span{width:8px;height:8px;border-radius:50%;background:var(--gold2);
+    border:1.5px solid var(--gold)}
+  .corp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .corp-card{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;
+    background:var(--card);border:1px solid var(--line);box-shadow:0 2px 10px rgba(122,59,46,.07);
+    transition:box-shadow .18s,transform .18s}
+  .corp-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+  .corp-photo{display:block;width:100%;aspect-ratio:4/5;overflow:hidden;background:var(--cream2);
+    border:0;padding:0;cursor:zoom-in}
+  .corp-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+  .corp-card:hover .corp-photo img{transform:scale(1.04)}
+  .corp-photo:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+  .corp-body{flex:1;display:flex;flex-direction:column;padding:14px 16px 16px}
+  .corp-body h3{font-family:"Playfair Display",Georgia,serif;font-size:18.5px;font-weight:600;
+    line-height:1.25;margin:0 0 5px;color:var(--brown)}
+  .corp-body p{margin:0;font-size:14px;line-height:1.45;color:var(--muted)}
+  .corp-foot{margin-top:auto;padding-top:14px;display:flex;align-items:center;
+    justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .corp-price{font-size:13px;font-weight:700;color:#A85A66}
+  .corp-enquire{display:inline-flex;align-items:center;justify-content:center;min-height:40px;
+    padding:8px 18px;border-radius:999px;background:var(--gold);color:#FFF8F0;
+    font-weight:800;font-size:14px;text-decoration:none}
+  .corp-enquire:hover{background:#A85A66}
+  .corp-enquire:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+
+  /* Corporate collection lightbox */
+  .corp-lightbox{position:fixed;inset:0;z-index:70;display:none;align-items:center;justify-content:center;
+    padding:18px;background:rgba(122,59,46,.62)}
+  .corp-lightbox.open{display:flex}
+  .corp-lightbox-box{background:var(--card);border-radius:18px;max-width:640px;width:100%;
+    max-height:92vh;overflow:auto;box-shadow:var(--shadow);position:relative}
+  .corp-lightbox-box img{display:block;width:100%;max-height:72vh;object-fit:contain;background:var(--cream2)}
+  .corp-lightbox-info{display:flex;align-items:center;justify-content:space-between;gap:14px;
+    flex-wrap:wrap;padding:16px 20px 18px}
+  .corp-lightbox-info h3{font-family:"Playfair Display",Georgia,serif;font-size:22px;font-weight:600;
+    line-height:1.2;margin:0;color:var(--brown)}
+  .corp-lightbox-info p{margin:4px 0 0;font-size:14px;color:var(--muted)}
+
+  /* Controls */
+  .controls{position:sticky;top:0;z-index:30;background:rgba(255,248,240,.96);backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);padding:14px 0 12px}
+  .search-row{display:flex;gap:10px;align-items:center}
+  .search{flex:1;display:flex;align-items:center;gap:9px;background:var(--card);border:1.5px solid var(--line);
+    border-radius:999px;padding:0 8px 0 16px;min-height:48px}
+  .search:focus-within{border-color:var(--gold)}
+  .search svg{flex:none;color:var(--muted)}
+  .search input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-size:16px;color:var(--ink);min-height:44px}
+  .search input::placeholder{color:#B98A7A}
+  .clear-btn{flex:none;border:0;background:var(--cream2);color:var(--brown2);font-weight:800;border-radius:999px;
+    min-height:36px;padding:6px 14px;display:none}
+  .clear-btn.show{display:block}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .chip{border:1.5px solid var(--line);background:var(--card);color:var(--brown2);border-radius:999px;
+    min-height:40px;padding:8px 16px;font-weight:700;font-size:14px}
+  .chip:hover{border-color:var(--gold)}
+  .chip.active{background:var(--gold);border-color:var(--gold);color:#FFF8F0}
+  .count{margin:16px 0 4px;color:var(--muted);font-size:14.5px;font-weight:600}
+  .count b{color:var(--ink)}
+
+  /* Grid */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;padding:14px 0 44px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;
+    box-shadow:0 2px 10px rgba(122,59,46,.06);transition:box-shadow .18s,transform .18s}
+  .card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+  .card-photo{position:relative;border:0;padding:0;background:var(--cream2);display:block;width:100%;aspect-ratio:4/3;overflow:hidden}
+  .card-photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .badge{position:absolute;top:10px;left:10px;background:var(--gold2);color:var(--brown);font-size:11.5px;font-weight:800;
+    letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+  .badge.soft{background:rgba(122,59,46,.85);color:#FFF8F0}
+  .photo-count{position:absolute;bottom:10px;right:10px;background:rgba(122,59,46,.78);color:#FFF8F0;font-size:12px;
+    font-weight:700;padding:4px 9px;border-radius:999px}
+  .card-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:3px;flex:1}
+  .card-name{font-family:"Playfair Display",Georgia,serif;font-size:19px;font-weight:600;line-height:1.2;margin:0}
+  .card-name button{border:0;background:none;padding:0;text-align:left;color:inherit;font:inherit;min-height:0}
+  .card-name button:hover{color:var(--gold)}
+  .card-code{font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#A85A66}
+  .card-meta{font-size:14px;color:var(--muted);margin-top:3px}
+  .card-price{font-size:14px;font-weight:700;color:var(--brown2);margin-top:2px}
+  .add-btn{margin-top:auto;padding-top:12px}
+  .add-btn button{width:100%;min-height:44px;border-radius:999px;border:1.5px solid var(--gold);background:transparent;
+    color:var(--brown);font-weight:800;font-size:14.5px}
+  .add-btn button:hover{background:var(--cream2)}
+  .add-btn button.added{background:var(--gold);color:#FFF8F0}
+  .empty{grid-column:1/-1;text-align:center;padding:56px 20px;color:var(--muted)}
+  .empty h2{font-family:"Playfair Display",Georgia,serif;color:var(--ink);margin:0 0 8px;font-size:24px}
+  .empty .btn{margin-top:14px;background:var(--gold);color:#FFF8F0}
+
+  /* Footer */
+  footer{background:var(--cream2);color:#8A5A4C;border-top:1px solid var(--line);padding:38px 0 calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .foot-grid{display:grid;grid-template-columns:1.25fr 1fr .85fr .95fr;gap:26px}
+  footer h3{font-family:"Playfair Display",Georgia,serif;color:var(--brown);margin:0 0 10px;font-size:21px}
+  footer p{margin:0 0 6px;line-height:1.6;font-size:15px}
+  footer a{color:#A85A66;font-weight:700;text-decoration:none;display:inline-block;padding:5px 0}
+  footer a:hover{text-decoration:underline}
+
+  /* Floating enquiry button */
+  .fab{position:fixed;right:16px;z-index:40;display:inline-flex;align-items:center;gap:9px;min-height:52px;
+    padding:12px 20px;border-radius:999px;border:0;background:var(--gold);
+    color:#FFF8F0;font-weight:800;font-size:15.5px;box-shadow:0 12px 28px rgba(122,59,46,.35);
+    bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .fab .n{background:var(--gold2);color:var(--brown);min-width:26px;height:26px;border-radius:999px;display:inline-flex;
+    align-items:center;justify-content:center;font-size:14px;padding:0 7px}
+
+  /* Modal + drawer */
+  .scrim{position:fixed;inset:0;background:rgba(122,59,46,.45);z-index:50;display:none}
+  .scrim.open{display:block}
+  .modal{position:fixed;inset:0;z-index:60;display:none;align-items:center;justify-content:center;padding:16px}
+  .modal.open{display:flex}
+  .modal-box{background:var(--card);border-radius:20px;max-width:920px;width:100%;max-height:92vh;overflow:auto;
+    display:grid;grid-template-columns:1.15fr .85fr;box-shadow:var(--shadow);position:relative}
+  .modal-photo{background:var(--cream2);display:flex;flex-direction:column}
+  .modal-photo .main{position:relative;flex:1;min-height:300px}
+  .modal-photo .main img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--cream2)}
+  .nav-btn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;
+    background:rgba(122,59,46,.75);color:#FFF8F0;font-size:22px;line-height:1;display:flex;align-items:center;justify-content:center}
+  .nav-btn.prev{left:10px}.nav-btn.next{right:10px}
+  .thumbs{display:flex;gap:8px;padding:10px;overflow-x:auto;background:var(--card)}
+  .thumbs button{flex:none;width:64px;height:52px;padding:0;border:2px solid var(--line);border-radius:10px;overflow:hidden;background:none}
+  .thumbs button.active{border-color:var(--gold)}
+  .thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+  .modal-info{padding:26px 26px 24px;display:flex;flex-direction:column;gap:8px}
+  .modal-info h2{font-family:"Playfair Display",Georgia,serif;font-size:30px;line-height:1.15;margin:2px 0 0}
+  .modal-info .row{font-size:15.5px;color:var(--muted)}
+  .modal-info .row b{color:var(--ink)}
+  .modal-info .price{font-size:17px;font-weight:800;color:var(--brown2);margin-top:6px}
+  .modal-actions{display:flex;flex-direction:column;gap:10px;margin-top:auto;padding-top:18px}
+  .modal-actions .btn{width:100%}
+  .btn-brown{background:var(--gold);color:#FFF8F0}
+  .btn-brown.added{background:var(--green);color:#fff}
+  .btn-outline{border-color:var(--line);color:var(--brown2);background:transparent}
+  .close-x{position:absolute;top:10px;right:10px;z-index:5;width:44px;height:44px;border-radius:50%;border:0;
+    background:rgba(122,59,46,.8);color:#FFF8F0;font-size:20px;line-height:1}
+
+  .drawer{position:fixed;top:0;right:0;bottom:0;z-index:60;width:min(430px,94vw);background:var(--card);
+    display:none;flex-direction:column;box-shadow:-16px 0 40px rgba(122,59,46,.25)}
+  .drawer.open{display:flex;animation:slidein .25s ease}
+  @keyframes slidein{from{transform:translateX(60px);opacity:.4}to{transform:none;opacity:1}}
+  .drawer-head{display:flex;align-items:center;justify-content:space-between;padding:18px 20px 12px;border-bottom:1px solid var(--line)}
+  .drawer-head h2{font-family:"Playfair Display",Georgia,serif;margin:0;font-size:24px}
+  .drawer-head button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;font-size:18px;color:var(--ink)}
+  .drawer-items{flex:1;overflow:auto;padding:14px 20px}
+  .enq-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+  .enq-item img{width:64px;height:52px;object-fit:cover;border-radius:10px;flex:none}
+  .enq-item .t{flex:1;min-width:0}
+  .enq-item .t b{display:block;font-size:15.5px;line-height:1.25}
+  .enq-item .t span{font-size:13px;color:var(--muted)}
+  .qty{display:flex;align-items:center;gap:2px}
+  .qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--cream);font-size:17px;font-weight:800;color:var(--ink)}
+  .qty output{min-width:30px;text-align:center;font-weight:800}
+  .remove{border:0;background:none;color:#a33b2e;font-weight:800;min-height:36px;padding:6px 4px;font-size:13.5px}
+  .drawer-empty{text-align:center;color:var(--muted);padding:44px 10px;line-height:1.6}
+  .drawer-foot{border-top:1px solid var(--line);padding:16px 20px calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    display:flex;flex-direction:column;gap:10px}
+  .drawer-foot .btn{width:100%}
+  .btn-wa{background:var(--green);color:#fff}
+  .drawer-foot .note{font-size:13.5px;color:var(--muted);text-align:center;line-height:1.5}
+  .drawer-foot .note a{font-weight:800;color:var(--brown2)}
+
+  .toast{position:fixed;left:50%;transform:translate(-50%,20px);z-index:80;background:var(--brown);color:#FFF8F0;
+    padding:12px 20px;border-radius:999px;font-weight:700;font-size:14.5px;opacity:0;pointer-events:none;transition:.25s;
+    bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));max-width:92vw;text-align:center}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  @media (max-width:820px){
+    .hero{grid-template-columns:1fr;padding-bottom:26px}
+    .hero-photos{height:230px}
+    .custom-banner{padding-top:22px}
+    .custom-banner-inner{grid-template-columns:1fr;padding:28px 22px 24px;gap:10px}
+    .custom-collage{min-height:300px;margin-top:8px}
+    .custom-collage .shot-main{height:196px}
+    .custom-collage .shot-tall{height:224px;top:36px}
+    .custom-collage .shot-wide{height:128px}
+    .custom-collage .shot-small{height:108px}
+    .btn-enquire{width:100%}
+    .modal-box{grid-template-columns:1fr;max-height:94vh}
+    .modal-photo .main{min-height:260px;aspect-ratio:4/3;flex:none}
+    .foot-grid{grid-template-columns:1fr}
+    .grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
+    .card-body{padding:11px 12px 13px}
+    .card-name{font-size:16.5px}
+    .chip{font-size:13.5px;padding:7px 12px;min-height:38px}
+    .chips{gap:6px;margin-top:9px}
+    .controls{padding:10px 0 10px}
+    .gift-categories{padding:34px 0 8px}
+    .cat-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+    .cat-label{font-size:14.5px;padding:12px 10px;min-height:60px}
+    .cat-gallery-inner{padding-top:14px}
+    .cat-gallery-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+    .cat-gallery-body{padding:11px 12px 13px}
+    .cat-gallery-body h3{font-size:16px}
+    .cat-gallery-body p{font-size:13px}
+    .cat-gallery-foot{padding-top:11px}
+    .cat-gallery-foot .corp-enquire{width:100%}
+    .cat-gallery-enquire{width:100%}
+    .corp-collection{padding:30px 0 22px}
+    .corp-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+    .corp-body{padding:11px 12px 13px}
+    .corp-body h3{font-size:16px}
+    .corp-body p{font-size:13px}
+    .corp-foot{padding-top:11px}
+    .corp-enquire{width:100%}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <div class="brand">Swastik Packaging</div>
+        <div class="tagline">Gift packaging &amp; corporate gifting · Visakhapatnam</div>
+      </div>
+      <div class="head-phones">
+        <a href="tel:+919866051321">☎ +91 98660 51321</a>
+        <a href="tel:+917893206509">☎ +91 78932 06509</a>
+        <a href="https://www.instagram.com/swastikpackaging7/" target="_blank" rel="noopener" aria-label="Swastik Packaging on Instagram, @swastikpackaging7"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg> @swastikpackaging7</a>
+      </div>
+    </div>
+    <div class="hero">
+      <div>
+        <h1>Gift boxes &amp; hamper boxes, <em>ready for every celebration</em></h1>
+        <p>Browse the full Swastik Packaging catalog — named hamper boxes, gift boxes and chocolate boxes.
+           Pricing is on request and customisation is available. Add the designs you like to your enquiry
+           and send it to us in one tap.</p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="#catalog">Browse 100 products</a>
+          <button class="btn btn-ghost" id="seeNew" type="button">See 9 new additions</button>
+        </div>
+        <div class="hero-stats">
+          <span><b>100</b> products</span>
+          <span><b>9</b> new designs added</span>
+          <span><b>Visakhapatnam</b>, Andhra Pradesh</span>
+        </div>
+      </div>
+      <div class="hero-photos" aria-hidden="true">
+        <img src="__IMG_0__" alt="">
+        <img src="__IMG_1__" alt="">
+        <img src="__IMG_2__" alt="">
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="custom-banner" aria-labelledby="customHeading">
+  <div class="wrap">
+    <div class="custom-banner-inner">
+      <div class="custom-copy">
+        <p class="custom-eyebrow">Weddings · Celebrations · Corporate</p>
+        <h2 id="customHeading">Customised Wedding Hampers <em>&amp; Corporate Gifts</em></h2>
+        <p>Beautifully customised wedding hampers and corporate gifts, made to suit your
+           budget and requirements — for weddings, celebrations and every employee you value.</p>
+        <div class="custom-actions">
+          <a class="btn btn-enquire" href="https://wa.me/919866051321?text=Hello%20Swastik%20Packaging%2C%20I%20would%20like%20to%20enquire%20about%20customised%20wedding%20hampers%20%2F%20corporate%20gifts.%20Please%20share%20options%20as%20per%20my%20budget%20and%20requirements." target="_blank" rel="noopener">Enquire Now</a>
+          <a class="custom-call" href="tel:+919866051321">or call +91 98660 51321</a>
+        </div>
+        <ul class="custom-points">
+          <li>Wedding hampers</li>
+          <li>Corporate gifts</li>
+          <li>Made to your budget</li>
+        </ul>
+      </div>
+      <div class="custom-collage">
+        <figure class="shot-main"><img src="__IMG_3__" alt="Velvet Grandeur hamper box by Swastik Packaging"></figure>
+        <figure class="shot-tall"><img src="__IMG_4__" alt="Gulab Royale wedding hamper box by Swastik Packaging"></figure>
+        <figure class="shot-wide"><img src="__IMG_5__" alt="Rajwadi Dhol hamper box by Swastik Packaging"></figure>
+        <figure class="shot-small"><img src="__IMG_6__" alt="Hathi Mahal gift box by Swastik Packaging"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gift-categories" aria-labelledby="categoriesHeading">
+  <div class="wrap">
+    <h2 id="categoriesHeading">Corporate Gift Categories</h2>
+    <p class="sub">From wedding hampers to corporate gifting, we take care of everything from design
+       to delivery — customised to your budget and requirements.</p>
+    <div class="ornament" aria-hidden="true"><span></span></div>
+    <div class="cat-grid">
+      <button class="cat-card" type="button" data-category="onboarding" aria-haspopup="dialog" aria-label="View pictures for New Employee Onboarding Kits">
+        <span class="cat-photo"><img src="__IMG_7__" alt="Rolex Slider hamper box by Swastik Packaging" loading="lazy" decoding="async"><span class="cat-view">View pictures</span></span>
+        <span class="cat-label">New Employee Onboarding Kits</span>
+      </button>
+      <button class="cat-card" type="button" data-category="events" aria-haspopup="dialog" aria-label="View pictures for Corporate Event Favours">
+        <span class="cat-photo"><img src="__IMG_2__" alt="Crystal Treasure hamper trunk by Swastik Packaging" loading="lazy" decoding="async"><span class="cat-view">View pictures</span></span>
+        <span class="cat-label">Corporate Event Favours</span>
+      </button>
+      <button class="cat-card" type="button" data-category="pr" aria-haspopup="dialog" aria-label="View pictures for PR Packages and Media Kits">
+        <span class="cat-photo"><img src="__IMG_1__" alt="Bagh-e-Nazara gift box by Swastik Packaging" loading="lazy" decoding="async"><span class="cat-view">View pictures</span></span>
+        <span class="cat-label">PR Packages &amp; Media Kits</span>
+      </button>
+      <button class="cat-card" type="button" data-category="diwali" aria-haspopup="dialog" aria-label="View pictures for Diwali Corporate Gift Hampers">
+        <span class="cat-photo"><img src="__IMG_8__" alt="Festival Hamper Box with a Diwali diya design by Swastik Packaging" loading="lazy" decoding="async"><span class="cat-view">View pictures</span></span>
+        <span class="cat-label">Diwali Corporate Gift Hampers</span>
+      </button>
+      <button class="cat-card" type="button" data-category="christmas" aria-haspopup="dialog" aria-label="View pictures for Christmas and New Year Hampers">
+        <span class="cat-photo"><img src="__IMG_9__" alt="Gulnaar Hamper Majesty deep green floral box by Swastik Packaging" loading="lazy" decoding="async"><span class="cat-view">View pictures</span></span>
+        <span class="cat-label">Christmas &amp; New Year Hampers</span>
+      </button>
+      <button class="cat-card" type="button" data-category="womens" aria-haspopup="dialog" aria-label="View pictures for Women's Day Gift Hampers">
+        <span class="cat-photo"><img src="__IMG_4__" alt="Gulab Royale golden hamper box by Swastik Packaging" loading="lazy" decoding="async"><span class="cat-view">View pictures</span></span>
+        <span class="cat-label">Women's Day Gift Hampers</span>
+      </button>
+      <button class="cat-card" type="button" data-category="all" aria-haspopup="dialog" aria-label="View pictures for All Corporate Gift Hampers">
+        <span class="cat-photo"><img src="__IMG_10__" alt="Personalised executive gift set for corporate gifting" loading="lazy" decoding="async"><span class="cat-view">View pictures</span></span>
+        <span class="cat-label">All Corporate Gift Hampers</span>
+      </button>
+    </div>
+    <p class="cat-note">Tap any category to see its pictures, or call us on
+       <a href="tel:+919866051321">+91 98660 51321</a>.</p>
+  </div>
+</section>
+
+<section class="corp-collection" aria-labelledby="corpCollectionHeading">
+  <div class="wrap">
+    <h2 id="corpCollectionHeading">Corporate Gifting Collection</h2>
+    <p class="sub">Customised corporate hampers and gift sets, made to suit your budget
+       and requirements — enquire for options like these.</p>
+    <div class="ornament" aria-hidden="true"><span></span></div>
+    <div class="corp-grid">
+      <article class="corp-card">
+        <button class="corp-photo" type="button" data-corp-open
+          data-name="Personalised Executive Gift Set"
+          data-detail="Laptop bag, diary, tumbler, pen, keychain &amp; card holder"
+          data-src="__IMG_10__"
+          data-enquire="https://wa.me/919866051321?text=Hi%20Swastik%20Packaging%2C%20I%27m%20interested%20in%20the%20Personalised%20Executive%20Gift%20Set%20from%20your%20Corporate%20Gifting%20Collection.%20Please%20share%20options%20customised%20to%20my%20budget."
+          aria-label="View larger picture of Personalised Executive Gift Set">
+          <img src="__IMG_10__" alt="Personalised executive gift set with laptop bag, diary, tumbler, pen, keychain and card holder" loading="lazy" decoding="async">
+        </button>
+        <div class="corp-body">
+          <h3>Personalised Executive Gift Set</h3>
+          <p>Laptop bag, diary, tumbler, pen, keychain &amp; card holder</p>
+          <div class="corp-foot">
+            <span class="corp-price">Pricing on request</span>
+            <a class="corp-enquire" href="https://wa.me/919866051321?text=Hi%20Swastik%20Packaging%2C%20I%27m%20interested%20in%20the%20Personalised%20Executive%20Gift%20Set%20from%20your%20Corporate%20Gifting%20Collection.%20Please%20share%20options%20customised%20to%20my%20budget." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Personalised Executive Gift Set">Enquire</a>
+          </div>
+        </div>
+      </article>
+      <article class="corp-card">
+        <button class="corp-photo" type="button" data-corp-open
+          data-name="Navy Corporate Hamper Box"
+          data-detail="Diary, tumbler, bottle, mug &amp; pen in a keepsake box"
+          data-src="__IMG_11__"
+          data-enquire="https://wa.me/919866051321?text=Hi%20Swastik%20Packaging%2C%20I%27m%20interested%20in%20the%20Navy%20Corporate%20Hamper%20Box%20from%20your%20Corporate%20Gifting%20Collection.%20Please%20share%20options%20customised%20to%20my%20budget."
+          aria-label="View larger picture of Navy Corporate Hamper Box">
+          <img src="__IMG_11__" alt="Navy corporate hamper box with diary, tumbler, bottle, mug and pen" loading="lazy" decoding="async" style="object-position:50% 68%">
+        </button>
+        <div class="corp-body">
+          <h3>Navy Corporate Hamper Box</h3>
+          <p>Diary, tumbler, bottle, mug &amp; pen in a keepsake box</p>
+          <div class="corp-foot">
+            <span class="corp-price">Pricing on request</span>
+            <a class="corp-enquire" href="https://wa.me/919866051321?text=Hi%20Swastik%20Packaging%2C%20I%27m%20interested%20in%20the%20Navy%20Corporate%20Hamper%20Box%20from%20your%20Corporate%20Gifting%20Collection.%20Please%20share%20options%20customised%20to%20my%20budget." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Navy Corporate Hamper Box">Enquire</a>
+          </div>
+        </div>
+      </article>
+      <article class="corp-card">
+        <button class="corp-photo" type="button" data-corp-open
+          data-name="Kraft Dry Fruit Gift Box"
+          data-detail="Window box with dry fruits, finished with a satin ribbon"
+          data-src="__IMG_12__"
+          data-enquire="https://wa.me/919866051321?text=Hi%20Swastik%20Packaging%2C%20I%27m%20interested%20in%20the%20Kraft%20Dry%20Fruit%20Gift%20Box%20from%20your%20Corporate%20Gifting%20Collection.%20Please%20share%20options%20customised%20to%20my%20budget."
+          aria-label="View larger picture of Kraft Dry Fruit Gift Box">
+          <img src="__IMG_12__" alt="Kraft window gift boxes with dry fruits and satin ribbon bows" loading="lazy" decoding="async">
+        </button>
+        <div class="corp-body">
+          <h3>Kraft Dry Fruit Gift Box</h3>
+          <p>Window box with dry fruits, finished with a satin ribbon</p>
+          <div class="corp-foot">
+            <span class="corp-price">Pricing on request</span>
+            <a class="corp-enquire" href="https://wa.me/919866051321?text=Hi%20Swastik%20Packaging%2C%20I%27m%20interested%20in%20the%20Kraft%20Dry%20Fruit%20Gift%20Box%20from%20your%20Corporate%20Gifting%20Collection.%20Please%20share%20options%20customised%20to%20my%20budget." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Kraft Dry Fruit Gift Box">Enquire</a>
+          </div>
+        </div>
+      </article>
+      <article class="corp-card">
+        <button class="corp-photo" type="button" data-corp-open
+          data-name="Gourmet Hamper Basket"
+          data-detail="Coffee, tea, waffle chips &amp; gourmet treats in a basket"
+          data-src="__IMG_13__"
+          data-enquire="https://wa.me/919866051321?text=Hi%20Swastik%20Packaging%2C%20I%27m%20interested%20in%20the%20Gourmet%20Hamper%20Basket%20from%20your%20Corporate%20Gifting%20Collection.%20Please%20share%20options%20customised%20to%20my%20budget."
+          aria-label="View larger picture of Gourmet Hamper Basket">
+          <img src="__IMG_13__" alt="Gourmet hamper basket with coffee, tea, waffle chips and treats" loading="lazy" decoding="async">
+        </button>
+        <div class="corp-body">
+          <h3>Gourmet Hamper Basket</h3>
+          <p>Coffee, tea, waffle chips &amp; gourmet treats in a basket</p>
+          <div class="corp-foot">
+            <span class="corp-price">Pricing on request</span>
+            <a class="corp-enquire" href="https://wa.me/919866051321?text=Hi%20Swastik%20Packaging%2C%20I%27m%20interested%20in%20the%20Gourmet%20Hamper%20Basket%20from%20your%20Corporate%20Gifting%20Collection.%20Please%20share%20options%20customised%20to%20my%20budget." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Gourmet Hamper Basket">Enquire</a>
+          </div>
+        </div>
+      </article>
+      <article class="corp-card">
+        <button class="corp-photo" type="button" data-corp-open
+          data-name="Tulle-Wrapped Premium Hamper"
+          data-detail="Elegant net-wrapped hampers with bows and tassels"
+          data-src="__IMG_14__"
+          data-enquire="https://wa.me/919866051321?text=Hi%20Swastik%20Packaging%2C%20I%27m%20interested%20in%20the%20Tulle-Wrapped%20Premium%20Hamper%20from%20your%20Corporate%20Gifting%20Collection.%20Please%20share%20options%20customised%20to%20my%20budget."
+          aria-label="View larger picture of Tulle-Wrapped Premium Hamper">
+          <img src="__IMG_14__" alt="Premium hampers wrapped in cream tulle with gold bows and tassels" loading="lazy" decoding="async" style="object-position:50% 62%">
+        </button>
+        <div class="corp-body">
+          <h3>Tulle-Wrapped Premium Hamper</h3>
+          <p>Elegant net-wrapped hampers with bows and tassels</p>
+          <div class="corp-foot">
+            <span class="corp-price">Pricing on request</span>
+            <a class="corp-enquire" href="https://wa.me/919866051321?text=Hi%20Swastik%20Packaging%2C%20I%27m%20interested%20in%20the%20Tulle-Wrapped%20Premium%20Hamper%20from%20your%20Corporate%20Gifting%20Collection.%20Please%20share%20options%20customised%20to%20my%20budget." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Tulle-Wrapped Premium Hamper">Enquire</a>
+          </div>
+        </div>
+      </article>
+      <article class="corp-card">
+        <button class="corp-photo" type="button" data-corp-open
+          data-name="Leather Hamper Baskets"
+          data-detail="Baskets with dry fruits, treats &amp; fresh flowers"
+          data-src="__IMG_15__"
+          data-enquire="https://wa.me/919866051321?text=Hi%20Swastik%20Packaging%2C%20I%27m%20interested%20in%20the%20Leather%20Hamper%20Baskets%20from%20your%20Corporate%20Gifting%20Collection.%20Please%20share%20options%20customised%20to%20my%20budget."
+          aria-label="View larger picture of Leather Hamper Baskets">
+          <img src="__IMG_15__" alt="Leather hamper baskets in brown, green and navy with dry fruits and flowers" loading="lazy" decoding="async">
+        </button>
+        <div class="corp-body">
+          <h3>Leather Hamper Baskets</h3>
+          <p>Baskets with dry fruits, treats &amp; fresh flowers</p>
+          <div class="corp-foot">
+            <span class="corp-price">Pricing on request</span>
+            <a class="corp-enquire" href="https://wa.me/919866051321?text=Hi%20Swastik%20Packaging%2C%20I%27m%20interested%20in%20the%20Leather%20Hamper%20Baskets%20from%20your%20Corporate%20Gifting%20Collection.%20Please%20share%20options%20customised%20to%20my%20budget." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Leather Hamper Baskets">Enquire</a>
+          </div>
+        </div>
+      </article>
+      <article class="corp-card">
+        <button class="corp-photo" type="button" data-corp-open
+          data-name="Premium Dry Fruit Gift Box"
+          data-detail="Assorted dry fruits in a premium keepsake box"
+          data-src="__IMG_16__"
+          data-enquire="https://wa.me/919866051321?text=Hi%20Swastik%20Packaging%2C%20I%27m%20interested%20in%20the%20Premium%20Dry%20Fruit%20Gift%20Box%20from%20your%20Corporate%20Gifting%20Collection.%20Please%20share%20options%20customised%20to%20my%20budget."
+          aria-label="View larger picture of Premium Dry Fruit Gift Box">
+          <img src="__IMG_16__" alt="Premium cream gift boxes with assorted dry fruits and ribbon bows" loading="lazy" decoding="async" style="object-position:50% 58%">
+        </button>
+        <div class="corp-body">
+          <h3>Premium Dry Fruit Gift Box</h3>
+          <p>Assorted dry fruits in a premium keepsake box</p>
+          <div class="corp-foot">
+            <span class="corp-price">Pricing on request</span>
+            <a class="corp-enquire" href="https://wa.me/919866051321?text=Hi%20Swastik%20Packaging%2C%20I%27m%20interested%20in%20the%20Premium%20Dry%20Fruit%20Gift%20Box%20from%20your%20Corporate%20Gifting%20Collection.%20Please%20share%20options%20customised%20to%20my%20budget." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Premium Dry Fruit Gift Box">Enquire</a>
+          </div>
+        </div>
+      </article>
+      <article class="corp-card">
+        <button class="corp-photo" type="button" data-corp-open
+          data-name="Branded Corporate Gift Boxes"
+          data-detail="Custom-branded boxes for teams, clients &amp; events"
+          data-src="__IMG_17__"
+          data-enquire="https://wa.me/919866051321?text=Hi%20Swastik%20Packaging%2C%20I%27m%20interested%20in%20the%20Branded%20Corporate%20Gift%20Boxes%20from%20your%20Corporate%20Gifting%20Collection.%20Please%20share%20options%20customised%20to%20my%20budget."
+          aria-label="View larger picture of Branded Corporate Gift Boxes">
+          <img src="__IMG_17__" alt="Branded corporate gift boxes in navy and white with diary, treats and ribbon" loading="lazy" decoding="async">
+        </button>
+        <div class="corp-body">
+          <h3>Branded Corporate Gift Boxes</h3>
+          <p>Custom-branded boxes for teams, clients &amp; events</p>
+          <div class="corp-foot">
+            <span class="corp-price">Pricing on request</span>
+            <a class="corp-enquire" href="https://wa.me/919866051321?text=Hi%20Swastik%20Packaging%2C%20I%27m%20interested%20in%20the%20Branded%20Corporate%20Gift%20Boxes%20from%20your%20Corporate%20Gifting%20Collection.%20Please%20share%20options%20customised%20to%20my%20budget." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Branded Corporate Gift Boxes">Enquire</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="controls" id="catalog">
+  <div class="wrap">
+    <div class="search-row">
+      <label class="search">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <input id="search" type="search" placeholder="Search name, code or size — try “Raj Mudra”" aria-label="Search products by name, code or size" autocomplete="off">
+        <button class="clear-btn" id="clearSearch" type="button">Clear</button>
+      </label>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <h3>Swastik Packaging</h3>
+      <p>Gift packaging &amp; corporate gifting</p>
+      <p>Pricing on request · Customisation is available</p>
+    </div>
+    <div>
+      <h3>Visit us</h3>
+      <p>29-6-25 Hotel Amaravathi Lane,<br>Daba Gardens, Visakhapatnam,<br>Andhra Pradesh 530020</p>
+    </div>
+    <div>
+      <h3>Call us</h3>
+      <p><a href="tel:+919866051321">+91 98660 51321</a><br>
+         <a href="tel:+917893206509">+91 78932 06509</a></p>
+    </div>
+    <div>
+      <h3>Follow us</h3>
+      <p>Instagram<br>
+         <a href="https://www.instagram.com/swastikpackaging7/" target="_blank" rel="noopener">@swastikpackaging7</a></p>
+    </div>
+  </div>
+</footer>
+
+<button class="fab" id="openEnquiry" type="button" aria-label="Open your enquiry list">
+  Enquiry list <span class="n" id="enquiryCount">0</span>
+</button>
+
+<div class="scrim" id="scrim"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalName">
+  <div class="modal-box">
+    <button class="close-x" id="closeModal" type="button" aria-label="Close product details">✕</button>
+    <div class="modal-photo">
+      <div class="main">
+        <img id="modalImg" src="__IMG_18__" alt="">
+        <button class="nav-btn prev" id="prevImg" type="button" aria-label="Previous picture">‹</button>
+        <button class="nav-btn next" id="nextImg" type="button" aria-label="Next picture">›</button>
+      </div>
+      <div class="thumbs" id="thumbs"></div>
+    </div>
+    <div class="modal-info">
+      <div class="card-code" id="modalCode"></div>
+      <h2 id="modalName"></h2>
+      <p class="row" id="modalGroup"></p>
+      <p class="row">Size: <b id="modalSize"></b></p>
+      <p class="price">Pricing on request</p>
+      <p class="row">Customisation is available — tell us the quantity and occasion and we will quote for you.</p>
+      <div class="modal-actions">
+        <button class="btn btn-brown" id="modalAdd" type="button">Add to enquiry</button>
+        <a class="btn btn-outline" href="tel:+919866051321">Call +91 98660 51321</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<aside class="drawer" id="drawer" aria-label="Your enquiry list">
+  <div class="drawer-head">
+    <h2>Your enquiry</h2>
+    <button id="closeDrawer" type="button" aria-label="Close enquiry list">✕</button>
+  </div>
+  <div class="drawer-items" id="drawerItems"></div>
+  <div class="drawer-foot">
+    <a class="btn btn-wa" id="sendWhatsApp" href="#" target="_blank" rel="noopener">Send enquiry on WhatsApp</a>
+    <button class="btn btn-outline" id="copyEnquiry" type="button">Copy enquiry message</button>
+    <p class="note">Or call us: <a href="tel:+919866051321">+91 98660 51321</a> · <a href="tel:+917893206509">+91 78932 06509</a><br>
+    Pricing on request · Customisation is available</p>
+  </div>
+</aside>
+
+
+<div class="cat-gallery" id="catGallery" role="dialog" aria-modal="true" aria-labelledby="catGalleryTitle">
+  <div class="wrap cat-gallery-inner">
+    <div class="cat-gallery-top">
+      <button class="cat-back" id="catGalleryBack" type="button">← Back to catalog</button>
+      <a class="cat-back" href="tel:+919866051321" style="text-decoration:none">☎ +91 98660 51321</a>
+    </div>
+    <div class="cat-gallery-head">
+      <p class="cat-gallery-eyebrow">Corporate Gift Categories</p>
+      <h2 id="catGalleryTitle"></h2>
+      <p id="catGalleryIntro"></p>
+      <div class="cat-gallery-actions">
+        <a class="cat-gallery-enquire" id="catGalleryEnquire" href="https://wa.me/919866051321" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+      </div>
+    </div>
+    <p class="cat-gallery-count" id="catGalleryCount"></p>
+    <div class="cat-gallery-grid" id="catGalleryGrid"></div>
+    <p class="cat-gallery-note">Every hamper is customised to your budget and requirements.
+       Tap a picture to see it larger, enquire on WhatsApp, or call us on
+       <a href="tel:+919866051321">+91 98660 51321</a> / <a href="tel:+917893206509">+91 78932 06509</a>.</p>
+    <div class="cat-gallery-bottom">
+      <button class="cat-back" id="catGalleryBackBottom" type="button">← Back to all categories</button>
+    </div>
+  </div>
+</div>
+
+<div class="corp-lightbox" id="corpLightbox" role="dialog" aria-modal="true" aria-labelledby="corpLightboxName">
+  <div class="corp-lightbox-box">
+    <button class="close-x" id="closeCorpLightbox" type="button" aria-label="Close larger picture">✕</button>
+    <img id="corpLightboxImg" src="__IMG_10__" alt="">
+    <div class="corp-lightbox-info">
+      <div>
+        <h3 id="corpLightboxName"></h3>
+        <p id="corpLightboxDetail"></p>
+        <p>Pricing on request</p>
+      </div>
+      <a class="corp-enquire" id="corpLightboxEnquire" href="https://wa.me/919866051321" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="assets/images-1.js"></script>
+<script src="assets/images-2.js"></script>
+<script src="assets/images-3.js"></script>
+<script>
+document.querySelectorAll('[src^="__IMG_"],[data-src^="__IMG_"]').forEach(function(el){
+  ['src','data-src'].forEach(function(a){
+    var v=el.getAttribute(a);
+    if(v&&v.indexOf('__IMG_')===0){el.setAttribute(a,window.SWASTIK_IMAGES[parseInt(v.slice(6,-2),10)]);}
+  });
+});
+</script>
+<script>
+var PRODUCTS = [{"code": "6004", "name": "6004", "size": "9.5 × 9.5 × 3.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[19]]}, {"code": "6004B", "name": "6004B", "size": "9.5 × 9.5 × 3.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[20]]}, {"code": "6004D", "name": "6004D", "size": "9.5 × 9.5 × 3.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[21]]}, {"code": "6006B", "name": "6006B", "size": "9 × 6.5 × 3.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[22]]}, {"code": "6006D", "name": "6006D", "size": "9 × 6.5 × 3.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[23]]}, {"code": "6018B", "name": "6018B", "size": "10 × 10 × 4.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[24]]}, {"code": "6074", "name": "6074", "size": "18 × 14.5 × 4 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[25]]}, {"code": "6009", "name": "6009", "size": "11 × 10 × 3.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[26]]}, {"code": "6043C", "name": "6043C", "size": "9 × 5 × 3.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[27]]}, {"code": "6045", "name": "6045", "size": "9 × 9 × 3.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[28]]}, {"code": "6029C", "name": "6029C", "size": "10 × 10 × 6 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[29]]}, {"code": "6005A", "name": "6005A", "size": "16 × 12 × 4 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[30]]}, {"code": "6011C", "name": "6011C", "size": "14 × 10 × 4.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[31]]}, {"code": "6011", "name": "6011", "size": "14 × 10 × 4.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[32]]}, {"code": "6011A", "name": "6011A", "size": "14 × 10 × 4.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[33]]}, {"code": "6018C", "name": "6018C", "size": "10 × 10 × 4.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[34]]}, {"code": "6075", "name": "6075", "size": "10 × 10 × 3.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[35]]}, {"code": "6075A", "name": "6075A", "size": "10 × 10 × 3.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[36]]}, {"code": "6014", "name": "6014", "size": "15 × 7 × 8 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[37]]}, {"code": "6010A", "name": "6010A", "size": "10 × 10 × 4.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[38]]}, {"code": "6010", "name": "6010", "size": "10 × 10 × 4.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[39]]}, {"code": "6012A", "name": "6012A", "size": "17.75 × 7.5 × 2.7 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[40]]}, {"code": "6005", "name": "6005", "size": "13 × 6 × 3.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[41]]}, {"code": "6005D", "name": "6005D", "size": "13 × 6 × 3.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[42]]}, {"code": "6040", "name": "6040", "size": null, "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[43]]}, {"code": "6040A", "name": "6040A", "size": null, "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[44]]}, {"code": "6418", "name": "6418", "size": "14 × 10 × 4.5 in", "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[45]]}, {"code": "6420", "name": "6420", "size": null, "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[46]]}, {"code": "6407", "name": "6407", "size": null, "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[47]]}, {"code": "6403", "name": "6403", "size": null, "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[48]]}, {"code": "6416", "name": "6416", "size": null, "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[49]]}, {"code": "6401", "name": "6401", "size": null, "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[50]]}, {"code": "6405", "name": "6405", "size": null, "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[51]]}, {"code": "6006", "name": "6006", "size": null, "group": "Gift boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[52]]}, {"code": "GIFT 001", "name": "Shahi Gulaboo", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[53], SWASTIK_IMAGES[54]]}, {"code": "GIFT 002", "name": "Transparent Tohfa", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[55], SWASTIK_IMAGES[56]]}, {"code": "GIFT 003", "name": "Rolex Slider", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[7], SWASTIK_IMAGES[57]]}, {"code": "GIFT 004", "name": "Sultan'S Legacy", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[58], SWASTIK_IMAGES[59]]}, {"code": "GIFT 005", "name": "Madhubani", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[60], SWASTIK_IMAGES[61]]}, {"code": "GIFT 006", "name": "Manmohak Petals", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[62], SWASTIK_IMAGES[63]]}, {"code": "GIFT 007", "name": "Velvet Blossom", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[64], SWASTIK_IMAGES[65]]}, {"code": "GIFT 008", "name": "Raj Mudra", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[66], SWASTIK_IMAGES[67]]}, {"code": "GIFT 009", "name": "Shahi Pushp", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[68], SWASTIK_IMAGES[69]]}, {"code": "GIFT 010", "name": "New P.K. Radio", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[70], SWASTIK_IMAGES[71]]}, {"code": "GIFT 011", "name": "The Nawabi Chest", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[72], SWASTIK_IMAGES[73]]}, {"code": "GIFT 012", "name": "Butterfly Royale", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[74], SWASTIK_IMAGES[75]]}, {"code": "GIFT 013", "name": "Giant Samosa", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[76], SWASTIK_IMAGES[77]]}, {"code": "GIFT 014", "name": "Shahi Chakra", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[78], SWASTIK_IMAGES[79]]}, {"code": "GIFT 015", "name": "Darbar Treasure", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[80], SWASTIK_IMAGES[81]]}, {"code": "GIFT 016", "name": "Darbar-E-Khass", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[82], SWASTIK_IMAGES[83]]}, {"code": "GIFT 017", "name": "Trendy Trikon", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[84], SWASTIK_IMAGES[85]]}, {"code": "GIFT 018", "name": "Raj Mahal", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": true, "images": [SWASTIK_IMAGES[86], SWASTIK_IMAGES[87]]}, {"code": "GIFT 019", "name": "Oblique Box", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[88], SWASTIK_IMAGES[89]]}, {"code": "GIFT 020", "name": "Shell", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[90]]}, {"code": "GIFT 021", "name": "Royal Harvest", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[91], SWASTIK_IMAGES[92]]}, {"code": "GIFT 022", "name": "Mandala Hamper Box", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": true, "images": [SWASTIK_IMAGES[18], SWASTIK_IMAGES[0]]}, {"code": "GIFT 023", "name": "Shahi Hamper Velvet", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[93], SWASTIK_IMAGES[94]]}, {"code": "GIFT 024", "name": "Ratan Box", "size": "7 × 10 in", "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": true, "images": [SWASTIK_IMAGES[95], SWASTIK_IMAGES[96]]}, {"code": "GIFT 025", "name": "Velvet Grandeur", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": true, "images": [SWASTIK_IMAGES[3], SWASTIK_IMAGES[97]]}, {"code": "GIFT 026", "name": "Royal Aura", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[98], SWASTIK_IMAGES[99]]}, {"code": "GIFT 027", "name": "Rajwada Luxe", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[100], SWASTIK_IMAGES[101]]}, {"code": "GIFT 028", "name": "The Royal Hamper Casket", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[102], SWASTIK_IMAGES[103]]}, {"code": "GIFT 029", "name": "Shahi Dwar", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[104], SWASTIK_IMAGES[105]]}, {"code": "GIFT 030", "name": "Ruby Blossom Hamper Chest", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": true, "images": [SWASTIK_IMAGES[106], SWASTIK_IMAGES[107]]}, {"code": "GIFT 031", "name": "Gulnaar Hamper Majesty", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": true, "images": [SWASTIK_IMAGES[9], SWASTIK_IMAGES[108]]}, {"code": "GIFT 032", "name": "Royal Hamper Legacy", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[109], SWASTIK_IMAGES[110]]}, {"code": "GIFT 033", "name": "Shahi Hamper Sandook", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[111], SWASTIK_IMAGES[112]]}, {"code": "GIFT 034", "name": "Morbagh Royal", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[113], SWASTIK_IMAGES[114]]}, {"code": "GIFT 035", "name": "Mayur Mahal", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": true, "images": [SWASTIK_IMAGES[115], SWASTIK_IMAGES[116]]}, {"code": "GIFT 036", "name": "Noor-E-Mayur", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[117], SWASTIK_IMAGES[118]]}, {"code": "GIFT 037", "name": "Gajraj Hamper Darbar", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[119], SWASTIK_IMAGES[120]]}, {"code": "GIFT 038", "name": "Raj Hamper Angan", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[121], SWASTIK_IMAGES[122]]}, {"code": "GIFT 039", "name": "Bagh-E-Royale", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[123], SWASTIK_IMAGES[124]]}, {"code": "GIFT 040", "name": "Peacock Paradise", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[125], SWASTIK_IMAGES[126]]}, {"code": "GIFT 041", "name": "Royal Jute Hamper Basket", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": true, "images": [SWASTIK_IMAGES[127], SWASTIK_IMAGES[128]]}, {"code": "GIFT 042", "name": "Maharaja Hamper Basket", "size": "9 × 9 / 11 × 11 in", "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[129], SWASTIK_IMAGES[130]]}, {"code": "GIFT 043", "name": "Shehenshah Treasure", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": true, "images": [SWASTIK_IMAGES[131], SWASTIK_IMAGES[132]]}, {"code": "GIFT 044", "name": "Casa Royale", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[133], SWASTIK_IMAGES[134]]}, {"code": "GIFT 045", "name": "Mayur Khajana", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": true, "images": [SWASTIK_IMAGES[135], SWASTIK_IMAGES[136]]}, {"code": "GIFT 046", "name": "Mayur Khajana (2)", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[137], SWASTIK_IMAGES[138]]}, {"code": "GIFT 047", "name": "Darbar-E-Aam", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": true, "images": [SWASTIK_IMAGES[139], SWASTIK_IMAGES[140], SWASTIK_IMAGES[141], SWASTIK_IMAGES[142]]}, {"code": "GIFT 048", "name": "Darbar-E-Aam (2)", "size": null, "group": "Named gift boxes & hampers", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[143], SWASTIK_IMAGES[144], SWASTIK_IMAGES[145]]}, {"code": "UB HAMPER 01", "name": "Heritage Hamper Box", "size": "10 × 8 × 3 in", "group": "Hamper & chocolate boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[146]]}, {"code": "UB HAMPER 02", "name": "Festival Hamper Box", "size": "10 × 8 × 3 in", "group": "Hamper & chocolate boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[8]]}, {"code": "UB HAMPER 03", "name": "Sliding Matchbox", "size": "10 × 8 × 3 in", "group": "Hamper & chocolate boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[147]]}, {"code": "UB HAMPER 04", "name": "Chocolate 9 + 2 Jars Box", "size": null, "group": "Hamper & chocolate boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[148]]}, {"code": "UB HAMPER 05", "name": "Chocolate 6 Cavity Box", "size": null, "group": "Hamper & chocolate boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[149]]}, {"code": "UB HAMPER 06", "name": "Chocolate 9 Cavity Box", "size": null, "group": "Hamper & chocolate boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[150]]}, {"code": "UB HAMPER 07", "name": "Chocolate 15 Cavity Box", "size": null, "group": "Hamper & chocolate boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[151]]}, {"code": "UB HAMPER 08", "name": "Hamper Box", "size": "10 × 8 × 3 in", "group": "Hamper & chocolate boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[152]]}, {"code": "UB HAMPER 09", "name": "Hamper Box (2)", "size": null, "group": "Hamper & chocolate boxes", "isNew": false, "hasNewPicture": false, "images": [SWASTIK_IMAGES[153]]}, {"code": "NEW 01", "name": "Gulab Royale", "size": null, "group": "Named gift boxes & hampers", "isNew": true, "hasNewPicture": false, "images": [SWASTIK_IMAGES[4], SWASTIK_IMAGES[154]]}, {"code": "NEW 02", "name": "Meadow Royale", "size": null, "group": "Named gift boxes & hampers", "isNew": true, "hasNewPicture": false, "images": [SWASTIK_IMAGES[155]]}, {"code": "NEW 03", "name": "Heritage Mandala", "size": null, "group": "Named gift boxes & hampers", "isNew": true, "hasNewPicture": false, "images": [SWASTIK_IMAGES[156]]}, {"code": "NEW 04", "name": "Peacock Tales", "size": null, "group": "Named gift boxes & hampers", "isNew": true, "hasNewPicture": false, "images": [SWASTIK_IMAGES[157]]}, {"code": "NEW 05", "name": "Royal Darbar", "size": null, "group": "Named gift boxes & hampers", "isNew": true, "hasNewPicture": false, "images": [SWASTIK_IMAGES[158]]}, {"code": "NEW 06", "name": "Rajwadi Dhol", "size": null, "group": "Named gift boxes & hampers", "isNew": true, "hasNewPicture": false, "images": [SWASTIK_IMAGES[5], SWASTIK_IMAGES[159]]}, {"code": "NEW 07", "name": "Bagh-e-Nazara", "size": null, "group": "Named gift boxes & hampers", "isNew": true, "hasNewPicture": false, "images": [SWASTIK_IMAGES[1]]}, {"code": "NEW 08", "name": "Hathi Mahal", "size": null, "group": "Named gift boxes & hampers", "isNew": true, "hasNewPicture": false, "images": [SWASTIK_IMAGES[6]]}, {"code": "NEW 09", "name": "Crystal Treasure", "size": null, "group": "Named gift boxes & hampers", "isNew": true, "hasNewPicture": false, "images": [SWASTIK_IMAGES[2], SWASTIK_IMAGES[160]]}];
+var FILTERS = [
+  {id:"all", label:"All"},
+  {id:"new", label:"New additions"},
+  {id:"Named gift boxes & hampers", label:"Named hampers"},
+  {id:"Gift boxes", label:"Gift boxes"},
+  {id:"Hamper & chocolate boxes", label:"Chocolate boxes"}
+];
+var state = {filter:"all", query:""};
+var enquiry = {}; // code -> qty
+var current = null, currentImg = 0;
+
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function byCode(code){for(var i=0;i<PRODUCTS.length;i++) if(PRODUCTS[i].code===code) return PRODUCTS[i]; return null;}
+function displayCode(p){ return p.isNew ? "New addition" : p.code; }
+
+var grid=document.getElementById("grid"), countEl=document.getElementById("count"),
+    chipsEl=document.getElementById("chips"), searchEl=document.getElementById("search"),
+    clearBtn=document.getElementById("clearSearch");
+
+function matches(p){
+  if(state.filter==="new" && !p.isNew) return false;
+  if(state.filter!=="all" && state.filter!=="new" && p.group!==state.filter) return false;
+  var q=state.query.trim().toLowerCase();
+  if(!q) return true;
+  var hay=(p.name+" "+p.code+" "+(p.size||"")+" "+p.group).toLowerCase();
+  return q.split(/\s+/).every(function(w){return hay.indexOf(w)>-1;});
+}
+
+function renderChips(){
+  chipsEl.innerHTML=FILTERS.map(function(f){
+    var n = f.id==="all" ? PRODUCTS.length
+          : f.id==="new" ? PRODUCTS.filter(function(p){return p.isNew;}).length
+          : PRODUCTS.filter(function(p){return p.group===f.id;}).length;
+    return '<button type="button" class="chip'+(state.filter===f.id?" active":"")+'" data-filter="'+esc(f.id)+'">'
+      +esc(f.label)+' ('+n+')</button>';
+  }).join("");
+  chipsEl.querySelectorAll(".chip").forEach(function(b){
+    b.addEventListener("click",function(){ state.filter=b.getAttribute("data-filter"); render(); });
+  });
+}
+
+function cardHTML(p){
+  var added = !!enquiry[p.code];
+  var badge = p.isNew ? '<span class="badge">New</span>'
+            : p.hasNewPicture ? '<span class="badge soft">New picture</span>' : "";
+  var photos = p.images.length>1 ? '<span class="photo-count">'+p.images.length+' pictures</span>' : "";
+  return '<article class="card">'
+    +'<button type="button" class="card-photo" data-open="'+esc(p.code)+'" aria-label="View '+esc(p.name)+'">'
+    +'<img src="'+esc(p.images[0])+'" alt="'+esc(p.name)+' hamper box" loading="lazy" decoding="async">'
+    +badge+photos+'</button>'
+    +'<div class="card-body">'
+    +'<div class="card-code">'+esc(displayCode(p))+'</div>'
+    +'<h3 class="card-name"><button type="button" data-open="'+esc(p.code)+'">'+esc(p.name)+'</button></h3>'
+    +'<div class="card-meta">'+(p.size?esc(p.size):"Size not listed")+'</div>'
+    +'<div class="card-price">Pricing on request</div>'
+    +'<div class="add-btn"><button type="button" data-add="'+esc(p.code)+'" class="'+(added?"added":"")+'">'
+    +(added?"✓ In your enquiry":"Add to enquiry")+'</button></div>'
+    +'</div></article>';
+}
+
+function render(){
+  renderChips();
+  var list=PRODUCTS.filter(matches);
+  countEl.innerHTML="<b>"+list.length+"</b> of "+PRODUCTS.length+" products"
+    +(state.query.trim()?' for “'+esc(state.query.trim())+'”':"");
+  if(!list.length){
+    grid.innerHTML='<div class="empty"><h2>No products found</h2>'
+      +'<p>Try a different name, code or size — or browse the full catalog.</p>'
+      +'<button class="btn" type="button" id="resetFilters">Show all 100 products</button></div>';
+    document.getElementById("resetFilters").addEventListener("click",function(){
+      state={filter:"all",query:""}; searchEl.value=""; clearBtn.classList.remove("show"); render();
+    });
+    return;
+  }
+  grid.innerHTML=list.map(cardHTML).join("");
+  grid.querySelectorAll("[data-open]").forEach(function(el){
+    el.addEventListener("click",function(){ openProduct(el.getAttribute("data-open")); });
+  });
+  grid.querySelectorAll("[data-add]").forEach(function(el){
+    el.addEventListener("click",function(){ toggleEnquiry(el.getAttribute("data-add")); });
+  });
+}
+
+searchEl.addEventListener("input",function(){
+  state.query=searchEl.value;
+  clearBtn.classList.toggle("show",!!searchEl.value);
+  render();
+});
+clearBtn.addEventListener("click",function(){
+  searchEl.value=""; state.query=""; clearBtn.classList.remove("show"); render(); searchEl.focus();
+});
+document.getElementById("seeNew").addEventListener("click",function(){
+  state.filter="new"; render();
+  document.getElementById("catalog").scrollIntoView({behavior:"smooth"});
+});
+
+/* Enquiry */
+var toastTimer=null;
+function toast(msg){
+  var t=document.getElementById("toast"); t.textContent=msg; t.classList.add("show");
+  clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.classList.remove("show");},2600);
+}
+function enquiryList(){ return Object.keys(enquiry).map(function(c){return {p:byCode(c),qty:enquiry[c]};}); }
+function toggleEnquiry(code){
+  var p=byCode(code);
+  if(enquiry[code]){ delete enquiry[code]; toast(p.name+" removed from your enquiry"); }
+  else{ enquiry[code]=1; toast(p.name+" added to your enquiry"); }
+  syncEnquiry(); render();
+  if(current && current.code===code) syncModalAdd();
+}
+function syncEnquiry(){
+  var items=enquiryList();
+  document.getElementById("enquiryCount").textContent=items.length;
+  var box=document.getElementById("drawerItems");
+  if(!items.length){
+    box.innerHTML='<div class="drawer-empty">Your enquiry list is empty.<br>'
+      +'Tap “Add to enquiry” on any product and it will appear here, ready to send to us.</div>';
+  }else{
+    box.innerHTML=items.map(function(it){
+      var p=it.p;
+      return '<div class="enq-item"><img src="'+esc(p.images[0])+'" alt="">'
+        +'<div class="t"><b>'+esc(p.name)+'</b><span>'+esc(displayCode(p))
+        +(p.size?" · "+esc(p.size):"")+'</span><br>'
+        +'<button type="button" class="remove" data-remove="'+esc(p.code)+'">Remove</button></div>'
+        +'<div class="qty"><button type="button" data-dec="'+esc(p.code)+'" aria-label="Reduce quantity of '+esc(p.name)+'">−</button>'
+        +'<output>'+it.qty+'</output>'
+        +'<button type="button" data-inc="'+esc(p.code)+'" aria-label="Increase quantity of '+esc(p.name)+'">+</button></div></div>';
+    }).join("");
+    box.querySelectorAll("[data-remove]").forEach(function(b){
+      b.addEventListener("click",function(){ toggleEnquiry(b.getAttribute("data-remove")); });
+    });
+    box.querySelectorAll("[data-inc]").forEach(function(b){
+      b.addEventListener("click",function(){ enquiry[b.getAttribute("data-inc")]++; syncEnquiry(); });
+    });
+    box.querySelectorAll("[data-dec]").forEach(function(b){
+      b.addEventListener("click",function(){
+        var c=b.getAttribute("data-dec");
+        if(enquiry[c]>1) enquiry[c]--; else delete enquiry[c];
+        syncEnquiry(); render(); if(current) syncModalAdd();
+      });
+    });
+  }
+  var wa=document.getElementById("sendWhatsApp");
+  if(items.length){
+    wa.href="https://wa.me/919866051321?text="+encodeURIComponent(enquiryMessage());
+    wa.style.opacity="1"; wa.style.pointerEvents="auto";
+  }else{
+    wa.href="#"; wa.style.opacity=".45"; wa.style.pointerEvents="none";
+  }
+}
+function enquiryMessage(){
+  var lines=["Hello Swastik Packaging,","I would like pricing for these products from your catalog:",""];
+  enquiryList().forEach(function(it,i){
+    var p=it.p;
+    lines.push((i+1)+". "+p.name+(p.isNew?"":" ("+p.code+")")
+      +(p.size?" — "+p.size:"")+" — Qty: "+it.qty);
+  });
+  lines.push("","Please share pricing and customisation options. Thank you!");
+  return lines.join("\n");
+}
+document.getElementById("copyEnquiry").addEventListener("click",function(){
+  if(!enquiryList().length){ toast("Add a product to your enquiry first"); return; }
+  var msg=enquiryMessage();
+  function done(){ toast("Enquiry copied — paste it anywhere to send"); }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(msg).then(done,function(){ fallbackCopy(msg); done(); });
+  }else{ fallbackCopy(msg); done(); }
+});
+function fallbackCopy(text){
+  var ta=document.createElement("textarea"); ta.value=text; ta.style.position="fixed"; ta.style.opacity="0";
+  document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); }catch(e){}
+  document.body.removeChild(ta);
+}
+
+/* Drawer + modal */
+var scrim=document.getElementById("scrim"), drawer=document.getElementById("drawer"),
+    modal=document.getElementById("modal");
+function openDrawer(){ drawer.classList.add("open"); scrim.classList.add("open"); }
+function closeAll(){ drawer.classList.remove("open"); modal.classList.remove("open"); scrim.classList.remove("open"); }
+document.getElementById("openEnquiry").addEventListener("click",openDrawer);
+document.getElementById("closeDrawer").addEventListener("click",closeAll);
+document.getElementById("closeModal").addEventListener("click",closeAll);
+scrim.addEventListener("click",closeAll);
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape") closeAll();
+  if(modal.classList.contains("open")){
+    if(e.key==="ArrowRight") stepImg(1);
+    if(e.key==="ArrowLeft") stepImg(-1);
+  }
+});
+
+function openProduct(code){
+  current=byCode(code); currentImg=0;
+  document.getElementById("modalCode").textContent=displayCode(current);
+  document.getElementById("modalName").textContent=current.name;
+  document.getElementById("modalGroup").textContent=current.group;
+  document.getElementById("modalSize").textContent=current.size||"Size not listed — ask us";
+  syncModalAdd(); showImg();
+  modal.classList.add("open"); scrim.classList.add("open");
+}
+function syncModalAdd(){
+  var b=document.getElementById("modalAdd"), added=current && !!enquiry[current.code];
+  b.textContent=added?"✓ In your enquiry — tap to remove":"Add to enquiry";
+  b.classList.toggle("added",!!added);
+}
+document.getElementById("modalAdd").addEventListener("click",function(){
+  if(current) toggleEnquiry(current.code);
+});
+function showImg(){
+  var img=document.getElementById("modalImg");
+  img.src=current.images[currentImg];
+  img.alt=current.name+" — picture "+(currentImg+1)+" of "+current.images.length;
+  var multi=current.images.length>1;
+  document.getElementById("prevImg").style.display=multi?"flex":"none";
+  document.getElementById("nextImg").style.display=multi?"flex":"none";
+  document.getElementById("thumbs").innerHTML=multi?current.images.map(function(src,i){
+    return '<button type="button" data-thumb="'+i+'" class="'+(i===currentImg?"active":"")+'" aria-label="Show picture '+(i+1)+'">'
+      +'<img src="'+esc(src)+'" alt=""></button>';
+  }).join(""):"";
+  document.querySelectorAll("[data-thumb]").forEach(function(b){
+    b.addEventListener("click",function(){ currentImg=+b.getAttribute("data-thumb"); showImg(); });
+  });
+}
+function stepImg(d){
+  if(!current) return;
+  currentImg=(currentImg+d+current.images.length)%current.images.length;
+  showImg();
+}
+document.getElementById("prevImg").addEventListener("click",function(){stepImg(-1);});
+document.getElementById("nextImg").addEventListener("click",function(){stepImg(1);});
+modal.addEventListener("click",function(e){ if(e.target===modal) closeAll(); });
+
+render();
+syncEnquiry();
+</script>
+<script>
+(function(){
+  /* ============================================================
+     Corporate category galleries.
+     To add Gayatri's pictures for a category, add an item to that
+     category's "items" list below (name, detail, src) — or replace
+     the existing items. Tapping a category card shows its list.
+     ============================================================ */
+  var CATEGORY_GALLERIES = {
+    onboarding: {
+      title: "New Employee Onboarding Kits",
+      intro: "Welcome kits that make a new joiner's first day feel special — boxes and baskets ready to fill with your essentials, customised to your budget.",
+      items: [
+        {name:"Rolex Slider", detail:"Sliding hamper box with jars", src:SWASTIK_IMAGES[7]},
+        {name:"Transparent Tohfa", detail:"See-through keepsake box with jars", src:SWASTIK_IMAGES[55]},
+        {name:"Oblique Box", detail:"Teal floral hamper box", src:SWASTIK_IMAGES[88]},
+        {name:"Ratan Box", detail:"Mint lattice-lid gift box · 7 × 10 in", src:SWASTIK_IMAGES[95]},
+        {name:"Maharaja Hamper Basket", detail:"Carry hamper with a window front", src:SWASTIK_IMAGES[129]},
+        {name:"Hamper Box", detail:"Patterned boxes for welcome treats", src:SWASTIK_IMAGES[152]}
+      ]
+    },
+    events: {
+      title: "Corporate Event Favours",
+      intro: "Memorable favours for conferences, launches and celebrations — distinctive shapes your guests will love to take home.",
+      items: [
+        {name:"Crystal Treasure", detail:"Green trunk with glass jars", src:SWASTIK_IMAGES[2]},
+        {name:"Giant Samosa", detail:"Playful triangular favour box", src:SWASTIK_IMAGES[76]},
+        {name:"Trendy Trikon", detail:"Triangular box with rope handle", src:SWASTIK_IMAGES[84]},
+        {name:"Shell", detail:"Peach shell-shaped keepsake box", src:SWASTIK_IMAGES[90]},
+        {name:"Raj Mudra", detail:"Oval gold box with jars", src:SWASTIK_IMAGES[66]},
+        {name:"Chocolate 6 Cavity Box", detail:"Soft pink chocolate favour box", src:SWASTIK_IMAGES[149]}
+      ]
+    },
+    pr: {
+      title: "PR Packages & Media Kits",
+      intro: "Statement baskets, bags and boxes that make your brand unmissable — perfect for launches, influencers and media drops.",
+      items: [
+        {name:"Bagh-e-Nazara", detail:"Red royal garden hamper chest", src:SWASTIK_IMAGES[1]},
+        {name:"Royal Jute Hamper Basket", detail:"Jute basket with flowers and treats", src:SWASTIK_IMAGES[127]},
+        {name:"Raj Mahal", detail:"Palace-print carry bag hamper", src:SWASTIK_IMAGES[86]},
+        {name:"Peacock Paradise", detail:"Garden peacock hamper chest", src:SWASTIK_IMAGES[125]},
+        {name:"Darbar Treasure", detail:"Colourful arch-shaped gift box", src:SWASTIK_IMAGES[80]},
+        {name:"Royal Aura", detail:"Purple carry hamper with window", src:SWASTIK_IMAGES[98]}
+      ]
+    },
+    diwali: {
+      title: "Diwali Corporate Gift Hampers",
+      intro: "Festive Diwali hampers in rich colours and gold — dry fruits, sweets and diyas, customised to your budget for teams and clients.",
+      items: [
+        {name:"Festival Hamper Box", detail:"Happy Diwali diya box · 10 × 8 × 3 in", src:SWASTIK_IMAGES[8]},
+        {name:"Sliding Matchbox", detail:"Diwali sliding hamper box · 10 × 8 × 3 in", src:SWASTIK_IMAGES[147]},
+        {name:"Heritage Hamper Box", detail:"Red heritage festive box · 10 × 8 × 3 in", src:SWASTIK_IMAGES[146]},
+        {name:"Mandala Hamper Box", detail:"Blue and red mandala hamper chest", src:SWASTIK_IMAGES[18]},
+        {name:"Shahi Chakra", detail:"Round green and gold hamper box", src:SWASTIK_IMAGES[78]},
+        {name:"Rajwadi Dhol", detail:"Floral dhol hamper with gold ribbon", src:SWASTIK_IMAGES[5]}
+      ]
+    },
+    christmas: {
+      title: "Christmas & New Year Hampers",
+      intro: "Season's greetings in deep green, festive red and gold — hampers to thank teams and clients at year end.",
+      items: [
+        {name:"Gulnaar Hamper Majesty", detail:"Deep green floral hamper chest", src:SWASTIK_IMAGES[9]},
+        {name:"Royal Harvest", detail:"Green festive hamper box", src:SWASTIK_IMAGES[91]},
+        {name:"Velvet Blossom", detail:"Red blossom keepsake box", src:SWASTIK_IMAGES[64]},
+        {name:"Darbar-E-Khass", detail:"Floral-topped celebration chest", src:SWASTIK_IMAGES[82]},
+        {name:"Mayur Mahal", detail:"Peacock garden hamper box", src:SWASTIK_IMAGES[115]},
+        {name:"Shahi Pushp", detail:"Copper floral hamper box", src:SWASTIK_IMAGES[68]}
+      ]
+    },
+    womens: {
+      title: "Women's Day Gift Hampers",
+      intro: "Soft pink, floral and golden hampers to celebrate the women in your team — customised to your budget and requirements.",
+      items: [
+        {name:"Gulab Royale", detail:"Golden rose hamper chest", src:SWASTIK_IMAGES[4]},
+        {name:"Butterfly Royale", detail:"Soft pink round hamper with jars", src:SWASTIK_IMAGES[74]},
+        {name:"Manmohak Petals", detail:"Floral petal gift box", src:SWASTIK_IMAGES[62]},
+        {name:"Heritage Mandala", detail:"Pink peacock hamper chest", src:SWASTIK_IMAGES[156]},
+        {name:"Chocolate 9 Cavity Box", detail:"Blush pink chocolate box", src:SWASTIK_IMAGES[150]},
+        {name:"Hamper Box (2)", detail:"Treat box with fresh flowers", src:SWASTIK_IMAGES[153]}
+      ]
+    },
+    all: {
+      title: "All Corporate Gift Hampers",
+      intro: "Our corporate hamper collection — executive gift sets, gourmet baskets and branded boxes, customised to your budget and requirements.",
+      items: [
+        {name:"Personalised Executive Gift Set", detail:"Laptop bag, diary, tumbler, pen, keychain & card holder", src:SWASTIK_IMAGES[10]},
+        {name:"Navy Corporate Hamper Box", detail:"Diary, tumbler, bottle, mug & pen in a keepsake box", src:SWASTIK_IMAGES[11]},
+        {name:"Kraft Dry Fruit Gift Box", detail:"Window box with dry fruits, finished with a satin ribbon", src:SWASTIK_IMAGES[12]},
+        {name:"Gourmet Hamper Basket", detail:"Coffee, tea, waffle chips & gourmet treats in a basket", src:SWASTIK_IMAGES[13]},
+        {name:"Tulle-Wrapped Premium Hamper", detail:"Elegant net-wrapped hampers with bows and tassels", src:SWASTIK_IMAGES[14]},
+        {name:"Leather Hamper Baskets", detail:"Baskets with dry fruits, treats & fresh flowers", src:SWASTIK_IMAGES[15]},
+        {name:"Premium Dry Fruit Gift Box", detail:"Assorted dry fruits in a premium keepsake box", src:SWASTIK_IMAGES[16]},
+        {name:"Branded Corporate Gift Boxes", detail:"Custom-branded boxes for teams, clients & events", src:SWASTIK_IMAGES[17]}
+      ]
+    }
+  };
+
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+  function waLink(text){ return "https://wa.me/919866051321?text="+encodeURIComponent(text); }
+  function itemEnquire(item, categoryTitle){
+    return waLink("Hi Swastik Packaging, I'm interested in the "+item.name+" from your "+categoryTitle+
+      " collection. Please share options customised to my budget.");
+  }
+
+  /* Larger-picture lightbox (shared by the collection and the galleries) */
+  var box=document.getElementById("corpLightbox");
+  var img=document.getElementById("corpLightboxImg");
+  var name=document.getElementById("corpLightboxName");
+  var detail=document.getElementById("corpLightboxDetail");
+  var enquire=document.getElementById("corpLightboxEnquire");
+  var closeBtn=document.getElementById("closeCorpLightbox");
+  var lastFocus=null;
+  function openLightbox(item, trigger){
+    lastFocus=trigger||null;
+    img.src=item.src;
+    img.alt=item.alt||item.name;
+    name.textContent=item.name;
+    detail.textContent=item.detail||"";
+    enquire.href=item.enquire;
+    enquire.setAttribute("aria-label","Enquire on WhatsApp about "+item.name);
+    box.classList.add("open");
+    closeBtn.focus();
+  }
+  function closeLightbox(){
+    box.classList.remove("open");
+    if(lastFocus) lastFocus.focus();
+  }
+  document.querySelectorAll("[data-corp-open]").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      openLightbox({
+        name:btn.getAttribute("data-name"),
+        detail:btn.getAttribute("data-detail"),
+        src:btn.getAttribute("data-src"),
+        alt:btn.querySelector("img").alt,
+        enquire:btn.getAttribute("data-enquire")
+      }, btn);
+    });
+  });
+  closeBtn.addEventListener("click",closeLightbox);
+  box.addEventListener("click",function(e){ if(e.target===box) closeLightbox(); });
+
+  /* Category gallery */
+  var gallery=document.getElementById("catGallery");
+  var gTitle=document.getElementById("catGalleryTitle");
+  var gIntro=document.getElementById("catGalleryIntro");
+  var gCount=document.getElementById("catGalleryCount");
+  var gGrid=document.getElementById("catGalleryGrid");
+  var gEnquire=document.getElementById("catGalleryEnquire");
+  var gBack=document.getElementById("catGalleryBack");
+  var galleryTrigger=null;
+
+  function openGallery(key, trigger){
+    var cat=CATEGORY_GALLERIES[key];
+    if(!cat) return;
+    galleryTrigger=trigger||null;
+    gTitle.textContent=cat.title;
+    gIntro.textContent=cat.intro;
+    gCount.textContent=cat.items.length+" pictures · tap a picture to see it larger";
+    gEnquire.href=waLink("Hi Swastik Packaging, I'm interested in "+cat.title+
+      ". Please share options customised to my budget.");
+    gEnquire.setAttribute("aria-label","Enquire on WhatsApp about "+cat.title);
+    gGrid.innerHTML=cat.items.map(function(item,i){
+      return '<article class="cat-gallery-card">'
+        +'<button type="button" class="cat-gallery-photo" data-gallery-item="'+i+'" '
+        +'aria-label="View larger picture of '+esc(item.name)+'">'
+        +'<img src="'+esc(item.src)+'" alt="'+esc(item.name)+' — '+esc(cat.title)+' by Swastik Packaging" loading="lazy" decoding="async">'
+        +'</button>'
+        +'<div class="cat-gallery-body"><h3>'+esc(item.name)+'</h3>'
+        +(item.detail?'<p>'+esc(item.detail)+'</p>':"")
+        +'<div class="cat-gallery-foot"><span class="corp-price">Pricing on request</span>'
+        +'<a class="corp-enquire" href="'+esc(itemEnquire(item,cat.title))+'" target="_blank" rel="noopener" '
+        +'aria-label="Enquire on WhatsApp about '+esc(item.name)+'">Enquire</a></div>'
+        +'</div></article>';
+    }).join("");
+    gGrid.querySelectorAll("[data-gallery-item]").forEach(function(btn){
+      btn.addEventListener("click",function(){
+        var item=cat.items[+btn.getAttribute("data-gallery-item")];
+        openLightbox({
+          name:item.name, detail:item.detail, src:item.src,
+          alt:item.name+" — "+cat.title+" by Swastik Packaging",
+          enquire:itemEnquire(item,cat.title)
+        }, btn);
+      });
+    });
+    gallery.classList.add("open");
+    document.body.classList.add("gallery-open");
+    gallery.scrollTop=0;
+    gBack.focus();
+  }
+  function closeGallery(){
+    gallery.classList.remove("open");
+    document.body.classList.remove("gallery-open");
+    if(galleryTrigger) galleryTrigger.focus();
+  }
+  document.querySelectorAll("[data-category]").forEach(function(card){
+    card.addEventListener("click",function(){
+      openGallery(card.getAttribute("data-category"), card);
+    });
+  });
+  gBack.addEventListener("click",closeGallery);
+  document.getElementById("catGalleryBackBottom").addEventListener("click",closeGallery);
+  document.addEventListener("keydown",function(e){
+    if(e.key!=="Escape") return;
+    if(box.classList.contains("open")) closeLightbox();
+    else if(gallery.classList.contains("open")) closeGallery();
+  });
+})();
+</script>
+</body>
+</html>

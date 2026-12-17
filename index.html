@@ -1123,7 +1123,10 @@ syncEnquiry();
      from the pictures already in the catalog (PRODUCTS above):
      every picture of every matching product is included, with the
      lead pictures named first. A picture can appear in both
-     categories when it suits both.
+     categories when it suits both. At Gayatri's request, all
+     pictures of the 32 numeric-code products listed in
+     BOTH_CATEGORIES_CODES below were added to both categories,
+     in addition to the pictures already collated there.
      ============================================================ */
   function cleanSize(size){
     if(!size || /dimensions not mentioned/i.test(size)) return "";
@@ -1180,6 +1183,14 @@ syncEnquiry();
     "Collapsible Window and Jar Bags":true
   };
   var DIWALI_NAMED = {"Mandala Hamper Box":true, "Shahi Chakra":true, "Rajwadi Dhol":true};
+  /* The 32 products Gayatri asked to add to BOTH Wedding Hamper
+     and Diwali Corporate Gift Hampers (all of their pictures). */
+  var BOTH_CATEGORIES_CODES = {};
+  ["6004","6004B","6004D","6006B","6006D","6018B","6074","6009",
+   "6043C","6045","6029C","6005A","6011C","6011","6011A","6018C",
+   "6075","6075A","6014","6010A","6010","6012A","6005","6005D",
+   "6040","6040A","6418","6420","6407","6403","6416","6401"
+  ].forEach(function(code){ BOTH_CATEGORIES_CODES[code]=true; });
   var CATEGORY_GALLERIES = {
     onboarding: {
       title: "New Employee Onboarding Kits",
@@ -1197,9 +1208,10 @@ syncEnquiry();
       title: "Wedding Hamper",
       intro: "All our royal hamper boxes, velvet chests, baskets and bags gathered for weddings — customised to your budget and requirements.",
       /* Every picture of the named royal gift boxes & hampers,
-         plus the tulle-wrapped and leather-basket hampers. */
+         the 32 both-categories products, plus the tulle-wrapped
+         and leather-basket hampers. */
       items: collatePictures(
-        function(p){ return p.group==="Named gift boxes & hampers"; },
+        function(p){ return p.group==="Named gift boxes & hampers" || BOTH_CATEGORIES_CODES[p.code]; },
         ["Bagh-e-Nazara","Velvet Grandeur","Raj Mahal","Gulab Royale","Rajwadi Dhol",
          "Royal Jute Hamper Basket","Peacock Paradise","Darbar Treasure","Royal Aura",
          "Tulle-Wrapped Premium Hamper","Leather Hamper Baskets"],
@@ -1214,9 +1226,10 @@ syncEnquiry();
       intro: "All our Diwali bags and boxes, slider and cavity chocolate boxes, candle and tealight boxes and dry-fruit hampers — customised to your budget for teams and clients.",
       /* Every picture of the Diwali, hamper, slider, candle,
          cavity and collapsible/jar ranges, the festive named
-         boxes, and the dry-fruit corporate hampers. */
+         boxes, the 32 both-categories products, and the
+         dry-fruit corporate hampers. */
       items: collatePictures(
-        function(p){ return DIWALI_GROUPS[p.group] || DIWALI_NAMED[p.name]; },
+        function(p){ return DIWALI_GROUPS[p.group] || DIWALI_NAMED[p.name] || BOTH_CATEGORIES_CODES[p.code]; },
         ["Festival Hamper Box","Heritage Hamper Box","Sliding Matchbox","Diwali Bag",
          "Crimson Charm Box","Diwali Hamper File Box","Mandala Hamper Box","Shahi Chakra",
          "Rajwadi Dhol","Kraft Dry Fruit Gift Box","Premium Dry Fruit Gift Box",

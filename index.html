@@ -1118,7 +1118,68 @@ syncEnquiry();
      To add Gayatri's pictures for a category, add an item to that
      category's "items" list below (name, detail, src) — or replace
      the existing items. Tapping a category card shows its list.
+
+     Wedding Hamper and Diwali Corporate Gift Hampers are collated
+     from the pictures already in the catalog (PRODUCTS above):
+     every picture of every matching product is included, with the
+     lead pictures named first. A picture can appear in both
+     categories when it suits both.
      ============================================================ */
+  function cleanSize(size){
+    if(!size || /dimensions not mentioned/i.test(size)) return "";
+    return size.replace(/\s*\([^)]*\)/g,"").trim();
+  }
+  var GROUP_ORDER = {
+    "Diwali Hamper Bags and Boxes":0,
+    "Hamper & chocolate boxes":1,
+    "Chocolate Slider Boxes":2,
+    "Candle and Tealight Boxes":3,
+    "Chocolate Cavity Boxes":4,
+    "Collapsible Window and Jar Bags":5,
+    "Named gift boxes & hampers":6
+  };
+  function collatePictures(match, leadNames, extras){
+    var seen={}, items=[];
+    (window.PRODUCTS||[]).forEach(function(p){
+      if(!match(p)) return;
+      p.images.forEach(function(src,i){
+        if(seen[src]) return;
+        seen[src]=true;
+        var parts=[p.code], size=cleanSize(p.size);
+        if(size) parts.push(size);
+        if(p.images.length>1) parts.push("Picture "+(i+1)+" of "+p.images.length);
+        items.push({name:p.name, detail:parts.join(" · "), src:src, group:p.group});
+      });
+    });
+    (extras||[]).forEach(function(item){
+      if(seen[item.src]) return;
+      seen[item.src]=true;
+      items.push(item);
+    });
+    function leadRank(item){
+      var i=leadNames.indexOf(item.name);
+      return i<0 ? leadNames.length : i;
+    }
+    function groupRank(item){
+      return item.group in GROUP_ORDER ? GROUP_ORDER[item.group] : 99;
+    }
+    /* Array.prototype.sort is stable, so catalog order is kept
+       within each lead/group rank. */
+    items.sort(function(a,b){
+      return leadRank(a)-leadRank(b) || groupRank(a)-groupRank(b);
+    });
+    items.forEach(function(item){ delete item.group; });
+    return items;
+  }
+  var DIWALI_GROUPS = {
+    "Diwali Hamper Bags and Boxes":true,
+    "Hamper & chocolate boxes":true,
+    "Chocolate Slider Boxes":true,
+    "Candle and Tealight Boxes":true,
+    "Chocolate Cavity Boxes":true,
+    "Collapsible Window and Jar Bags":true
+  };
+  var DIWALI_NAMED = {"Mandala Hamper Box":true, "Shahi Chakra":true, "Rajwadi Dhol":true};
   var CATEGORY_GALLERIES = {
     onboarding: {
       title: "New Employee Onboarding Kits",
@@ -1134,27 +1195,38 @@ syncEnquiry();
     },
     wedding: {
       title: "Wedding Hamper",
-      intro: "Beautiful wedding hampers in royal colours and gold — baskets, bags and boxes customised to your budget and requirements.",
-      items: [
-        {name:"Bagh-e-Nazara", detail:"Red royal garden hamper chest", src:SWASTIK_IMAGES[1]},
-        {name:"Royal Jute Hamper Basket", detail:"Jute basket with flowers and treats", src:SWASTIK_IMAGES[213]},
-        {name:"Raj Mahal", detail:"Palace-print carry bag hamper", src:SWASTIK_IMAGES[171]},
-        {name:"Peacock Paradise", detail:"Garden peacock hamper chest", src:SWASTIK_IMAGES[211]},
-        {name:"Darbar Treasure", detail:"Colourful arch-shaped gift box", src:SWASTIK_IMAGES[165]},
-        {name:"Royal Aura", detail:"Purple carry hamper with window", src:SWASTIK_IMAGES[183]}
-      ]
+      intro: "All our royal hamper boxes, velvet chests, baskets and bags gathered for weddings — customised to your budget and requirements.",
+      /* Every picture of the named royal gift boxes & hampers,
+         plus the tulle-wrapped and leather-basket hampers. */
+      items: collatePictures(
+        function(p){ return p.group==="Named gift boxes & hampers"; },
+        ["Bagh-e-Nazara","Velvet Grandeur","Raj Mahal","Gulab Royale","Rajwadi Dhol",
+         "Royal Jute Hamper Basket","Peacock Paradise","Darbar Treasure","Royal Aura",
+         "Tulle-Wrapped Premium Hamper","Leather Hamper Baskets"],
+        [
+          {name:"Tulle-Wrapped Premium Hamper", detail:"Elegant net-wrapped hampers with bows and tassels", src:SWASTIK_IMAGES[13]},
+          {name:"Leather Hamper Baskets", detail:"Baskets with dry fruits, treats & fresh flowers", src:SWASTIK_IMAGES[14]}
+        ]
+      )
     },
     diwali: {
       title: "Diwali Corporate Gift Hampers",
-      intro: "Festive Diwali hampers in rich colours and gold — dry fruits, sweets and diyas, customised to your budget for teams and clients.",
-      items: [
-        {name:"Festival Hamper Box", detail:"Happy Diwali diya box · 10 × 8 × 3 in", src:SWASTIK_IMAGES[8]},
-        {name:"Sliding Matchbox", detail:"Diwali sliding hamper box · 10 × 8 × 3 in", src:SWASTIK_IMAGES[238]},
-        {name:"Heritage Hamper Box", detail:"Red heritage festive box · 10 × 8 × 3 in", src:SWASTIK_IMAGES[232]},
-        {name:"Mandala Hamper Box", detail:"Blue and red mandala hamper chest", src:SWASTIK_IMAGES[17]},
-        {name:"Shahi Chakra", detail:"Round green and gold hamper box", src:SWASTIK_IMAGES[163]},
-        {name:"Rajwadi Dhol", detail:"Floral dhol hamper with gold ribbon", src:SWASTIK_IMAGES[5]}
-      ]
+      intro: "All our Diwali bags and boxes, slider and cavity chocolate boxes, candle and tealight boxes and dry-fruit hampers — customised to your budget for teams and clients.",
+      /* Every picture of the Diwali, hamper, slider, candle,
+         cavity and collapsible/jar ranges, the festive named
+         boxes, and the dry-fruit corporate hampers. */
+      items: collatePictures(
+        function(p){ return DIWALI_GROUPS[p.group] || DIWALI_NAMED[p.name]; },
+        ["Festival Hamper Box","Heritage Hamper Box","Sliding Matchbox","Diwali Bag",
+         "Crimson Charm Box","Diwali Hamper File Box","Mandala Hamper Box","Shahi Chakra",
+         "Rajwadi Dhol","Kraft Dry Fruit Gift Box","Premium Dry Fruit Gift Box",
+         "Gourmet Hamper Basket"],
+        [
+          {name:"Kraft Dry Fruit Gift Box", detail:"Window box with dry fruits, finished with a satin ribbon", src:SWASTIK_IMAGES[11]},
+          {name:"Premium Dry Fruit Gift Box", detail:"Assorted dry fruits in a premium keepsake box", src:SWASTIK_IMAGES[15]},
+          {name:"Gourmet Hamper Basket", detail:"Coffee, tea, waffle chips & gourmet treats in a basket", src:SWASTIK_IMAGES[12]}
+        ]
+      )
     },
     all: {
       title: "All Corporate Gift Hampers",
@@ -1272,10 +1344,11 @@ syncEnquiry();
   document.querySelectorAll("[data-category]").forEach(function(card){
     var cat=CATEGORY_GALLERIES[card.getAttribute("data-category")];
     var photo=card.querySelector(".cat-photo");
-    /* Hovering a category card cycles through that category's pictures */
+    /* Hovering a category card cycles through that category's
+       pictures (first eight — the full collation is in the gallery) */
     if(cat && photo && window.attachHoverSlideshow){
       window.attachHoverSlideshow(card, photo,
-        cat.items.map(function(item){ return item.src; }));
+        cat.items.slice(0,8).map(function(item){ return item.src; }));
     }
     card.addEventListener("click",function(){
       if(photo && photo._stopSlideshow) photo._stopSlideshow();

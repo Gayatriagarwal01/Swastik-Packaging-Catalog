@@ -778,6 +778,7 @@
 <script src="assets/images-4.js"></script>
 <script src="assets/images-5.js"></script>
 <script src="assets/images-6.js"></script>
+<script src="assets/images-7.js"></script>
 <script>
 document.querySelectorAll('[src^="__IMG_"],[data-src^="__IMG_"]').forEach(function(el){
   ['src','data-src'].forEach(function(a){
@@ -1224,11 +1225,17 @@ syncEnquiry();
     diwali: {
       title: "Diwali Corporate Gift Hampers",
       intro: "All our Diwali bags and boxes, slider and cavity chocolate boxes, candle and tealight boxes and dry-fruit hampers — customised to your budget for teams and clients.",
-      /* Every picture of the Diwali, hamper, slider, candle,
-         cavity and collapsible/jar ranges, the festive named
-         boxes, the 32 both-categories products, and the
-         dry-fruit corporate hampers. */
-      items: collatePictures(
+      /* Gayatri's 4 sent Diwali pictures first, then every picture
+         of the Diwali, hamper, slider, candle, cavity and
+         collapsible/jar ranges, the festive named boxes, the 32
+         both-categories products, and the dry-fruit corporate
+         hampers. */
+      items: [
+        {name:"Red Ribbon Diwali Hamper Box", detail:"Snacks, copper tumblers & a candle in a red ribbon-tied box", src:SWASTIK_IMAGES[309]},
+        {name:"Green Lotus Diwali Hamper Box", detail:"Dry fruits, chocolates & lotus diyas in a green hamper box", src:SWASTIK_IMAGES[310]},
+        {name:"Blue Happy Diwali Hamper Box", detail:"Dry fruits, chocolates & pearl diyas in a Happy Diwali keepsake box", src:SWASTIK_IMAGES[311]},
+        {name:"Bulk Corporate Diwali Hampers", detail:"Ready-to-gift corporate hampers with tumblers, tea, incense & diyas", src:SWASTIK_IMAGES[312]}
+      ].concat(collatePictures(
         function(p){ return DIWALI_GROUPS[p.group] || DIWALI_NAMED[p.name] || BOTH_CATEGORIES_CODES[p.code]; },
         ["Festival Hamper Box","Heritage Hamper Box","Sliding Matchbox","Diwali Bag",
          "Crimson Charm Box","Diwali Hamper File Box","Mandala Hamper Box","Shahi Chakra",
@@ -1239,7 +1246,7 @@ syncEnquiry();
           {name:"Premium Dry Fruit Gift Box", detail:"Assorted dry fruits in a premium keepsake box", src:SWASTIK_IMAGES[15]},
           {name:"Gourmet Hamper Basket", detail:"Coffee, tea, waffle chips & gourmet treats in a basket", src:SWASTIK_IMAGES[12]}
         ]
-      )
+      ))
     },
     all: {
       title: "All Corporate Gift Hampers",
